@@ -401,7 +401,7 @@ pinned: true
 
 ### Monday, November 23
 
-- [ ] ASTR 103: Homework 24
+- [x] ASTR 103: Homework 24
 - [ ] GEOG 121: Reading
 - [x] MATH 210: Homework
 
@@ -425,7 +425,7 @@ pinned: true
 
 ### Wednesday, December 2
 
-- [ ] ASTR 103: Homework 25
+- [x] ASTR 103: Homework 25
 - [x] MATH 210: Homework
 
 ### Friday, December 4

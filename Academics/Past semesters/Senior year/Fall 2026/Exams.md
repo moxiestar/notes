@@ -47,11 +47,26 @@ pinned: true
 
 ### ==🔵Final | December 8==
 
+**Format:** 80 multiple choice questions
+
+**Content:** Everything
+
+**Things to review**
+
+- [ ] **==🔴Review old exams==**
+- [ ] **==🔴Go through LT checks and add material to notes==**
+- [ ] **Flashcards (AI-generated for Module 4 + key terms/pain points for all modules)**
+  - [ ] Remember to create flashcards matching concepts to formulas
+- [ ] **Practice exams (midterms + final)**
+- [ ] **Claude review (include class slides, notes, practice exam)**
+
+**Result:** ?
+
 # GEOG 121
 
 ### Midterm | October 5
 
-**Format:** multiple choice, short answer, and one essay
+**Format:** Multiple choice, short answer, and one essay
 
 **Content:** Everything so far
 
@@ -65,6 +80,19 @@ pinned: true
 
 ### ==🔵Final | December 4==
 
+**Format:** Multiple choice, short answer, and one essay
+
+**Content:** Everything so far
+
+**Things to review**
+
+- [ ] Flashcards (Quizlet)
+- [ ] ==🔴Catch up on readings==
+- [ ] Claude review (notes, interactive tests)
+- [ ] Study guide (fill out in Octarine)
+
+**Result:** ?
+
 # MATH 210
 
 ### Midterm 1 | September 24
@@ -73,7 +101,7 @@ pinned: true
 
 **Content:** Lectures 1.1-2.7
 
-**Cheat sheet:** one-sided page allowed
+**Cheat sheet:** One-sided page allowed
 
 **First phase of review**
 
@@ -141,7 +169,7 @@ pinned: true
 
 **Content:** Lectures 3.1 - 8.1 (plus 2.3)
 
-**Cheat sheet:** one-sided page allowed
+**Cheat sheet:** One-sided page allowed
 
 **First phase of review**
 
@@ -180,7 +208,7 @@ pinned: true
 
 **Content:** Lectures 8.1.5 - 9.2 (but no PCA)
 
-**Cheat sheet:** one-sided page allowed
+**Cheat sheet:** One-sided page allowed
 
 **First phase of review**
 
@@ -197,3 +225,25 @@ pinned: true
 - [ ] ?
 
 ### ==🔵Final | December 8==
+
+**Format:** Short answer questions & multiple choice
+
+**Content:** Everything 
+
+**Cheat sheet:** One-sided page allowed
+
+**First phase of review**
+
+- [ ] Pre-class videos
+- [ ] Compile full notes on Module 3 & 4
+- [ ] Identify pain points and supplement with videos
+- [ ] Practice problems
+- [ ] Practice exam
+
+**Second phase of review**
+
+- [ ] Practice exam (generated based on pain points)
+
+**Third phase of review**
+
+- [ ] Create cheat sheet
