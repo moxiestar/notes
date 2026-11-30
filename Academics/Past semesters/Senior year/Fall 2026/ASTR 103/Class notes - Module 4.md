@@ -175,4 +175,9 @@
   - UAP sightings are correlated with population - the more people in an area, the more likely someone will see something
 - **Video sightings of UFOs**
   - DOD videos first released on online message forums, recently released to the public
-  - 
+  - **GoFast: video taken from a fighter jet that shows a small dot that appears to be moving extremely fast**
+    - The object is likely only moving at 20-50mph - a normal speed at its altitude
+      - **Parallax:** if an object is extremely close to you, optical illusions can make it seem like it’s moving extremely fast, regardless of its actual speed
+    - The object is likely a weather balloon
+  - **FLIR: video taken from a fighter jet that shows an object…**
+    - 
