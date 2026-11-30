@@ -196,4 +196,5 @@
 - **1886 UFO sighting**
   - Sent to a newspaper by a member of the US Consulate in Venezuela
   - Report describes how a family was wakened by a bright light, then suffered swelling, vomiting, and black sores
-    - Nine days after the sighting, the planets 
+  - These symptoms were most likely caused by radiation poisoning
+    - But how could this have been possible? No one knows
