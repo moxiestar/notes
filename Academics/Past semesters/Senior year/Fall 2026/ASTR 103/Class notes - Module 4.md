@@ -173,3 +173,6 @@
   - Reveals a secret UFO unit in the British government
   - Declassified in the 2000s
   - UAP sightings are correlated with population - the more people in an area, the more likely someone will see something
+- **Video sightings of UFOs**
+  - DOD videos first released on online message forums, recently released to the public
+  - 
