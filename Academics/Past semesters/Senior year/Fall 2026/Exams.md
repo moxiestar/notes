@@ -53,7 +53,7 @@ pinned: true
 
 **Things to review**
 
-- [ ] **==🔴Review old exams==**
+- [ ] **Review old exams**
 - [ ] **Go through LT checks and add material to notes**
 - [ ] **Flashcards (AI-generated for Module 4 + key terms/pain points for all modules)**
   - [ ] Remember to create flashcards matching concepts to formulas
