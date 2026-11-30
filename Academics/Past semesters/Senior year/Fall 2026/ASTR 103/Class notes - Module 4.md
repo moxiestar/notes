@@ -150,7 +150,7 @@
 - Features on the Moon caused by lava tubes
 - Straight rilles come from faults
 
-## Lecture Thirty-Three | Alien Artifacts
+## Lectures Thirty-Three & Thirty-Four | Alien Artifacts
 
 **UFOs**
 
@@ -186,4 +186,14 @@
   - **Gimbal: video taken from a fighter jet that shows an object…**
     - The object, that looks like a flying saucer, appears to rotate as it moves
       - This occurs due to the rotation of the camera, since the light reflected by the camera is rotating
+      - The *gimbal* is the mechanism that allows the camera to rotate
     - The “halo” around it is a result of video editing
+    - It’s most likely a camera artifact
+  - **Tic-Tac sightings**
+    - Tic-Tac-shaped objects appearing on fighter jet cameras that seemed to be moving against the wind
+    - These likely appeared due to radar testing done on Navy destroyers
+      - Likely part of false radar signals sent as part of Navy probing
+- **1886 UFO sighting**
+  - Sent to a newspaper by a member of the US Consulate in Venezuela
+  - Report describes how a family was wakened by a bright light, then suffered swelling, vomiting, and black sores
+    - Nine days after the sighting, the planets 
