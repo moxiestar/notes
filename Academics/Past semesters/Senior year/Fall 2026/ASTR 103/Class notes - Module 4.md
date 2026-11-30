@@ -178,6 +178,12 @@
   - **GoFast: video taken from a fighter jet that shows a small dot that appears to be moving extremely fast**
     - The object is likely only moving at 20-50mph - a normal speed at its altitude
       - **Parallax:** if an object is extremely close to you, optical illusions can make it seem like it’s moving extremely fast, regardless of its actual speed
-    - The object is likely a weather balloon
-  - **FLIR: video taken from a fighter jet that shows an object…**
-    - 
+    - It’s most likely a weather balloon
+  - **FLIR: video taken from a fighter jet that shows an object in visible and IR light**
+    - The object appears to change shape as it switches from visible to IR
+      - Note that IR does not necessarily capture objects accurately
+    - It’s most likely an airplane
+  - **Gimbal: video taken from a fighter jet that shows an object…**
+    - The object, that looks like a flying saucer, appears to rotate as it moves
+      - This occurs due to the rotation of the camera, since the light reflected by the camera is rotating
+    - The “halo” around it is a result of video editing
