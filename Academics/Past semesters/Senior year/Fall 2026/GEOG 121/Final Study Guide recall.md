@@ -1,7 +1,5 @@
 # Final Exam Study Guide | Recall
 
-# Midterm Study Guide | Recall
-
 **Globalization**
 
 - 
@@ -196,8 +194,8 @@
 
 **Immigration/emigration**
 
-- **Immigration:** 
-- **Emigration:** 
+- **Immigration:**
+- **Emigration:**
 
 **Kafala system**
 

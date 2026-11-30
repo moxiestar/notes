@@ -54,7 +54,7 @@ pinned: true
 **Things to review**
 
 - [ ] **==🔴Review old exams==**
-- [ ] **==🔴Go through LT checks and add material to notes==**
+- [ ] **Go through LT checks and add material to notes**
 - [ ] **Flashcards (AI-generated for Module 4 + key terms/pain points for all modules)**
   - [ ] Remember to create flashcards matching concepts to formulas
 - [ ] **Practice exams (midterms + final)**
@@ -87,7 +87,7 @@ pinned: true
 **Things to review**
 
 - [ ] Flashcards (Quizlet)
-- [ ] ==🔴Catch up on readings==
+- [ ] Catch up on readings
 - [ ] Claude review (notes, interactive tests)
 - [ ] Study guide (fill out in Octarine)
 
@@ -228,22 +228,24 @@ pinned: true
 
 **Format:** Short answer questions & multiple choice
 
-**Content:** Everything 
+**Content:** Everything
 
 **Cheat sheet:** One-sided page allowed
 
 **First phase of review**
 
-- [ ] Pre-class videos
-- [ ] Compile full notes on Module 3 & 4
-- [ ] Identify pain points and supplement with videos
-- [ ] Practice problems
-- [ ] Practice exam
+- [ ] **Pre-class videos**
+- [ ] **Compile full notes on Module 3 & 4**
+- [ ] **Identify pain points and supplement with videos**
+  - [ ] Review old exams
+- [ ] **Complete practice problems**
+- [ ] **Take practice final**
+- [ ] **Retake practice exams**
 
 **Second phase of review**
 
-- [ ] Practice exam (generated based on pain points)
+- [ ] Take AI practice exam (generated based on pain points)
 
 **Third phase of review**
 
-- [ ] Create cheat sheet
+- [ ] Create cheat sheet for Module 4
