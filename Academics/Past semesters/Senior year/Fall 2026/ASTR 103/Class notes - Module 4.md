@@ -24,7 +24,7 @@
 
 **Suess Effect**
 
-- **Isotopes**
+- **Isotopes BUTTPLUG**
   - Atoms that belong to the same element, but have different numbers of neutrons in their nuclei
   - A superscript number indicates the total number of protons and neutrons in an atom of a given isotope
   - **Carbon isotopes**
