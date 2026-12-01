@@ -979,5 +979,6 @@
 
 **Key themes**
 
--  Portrayal of the anti-whaling protestors as ridiculous and out-of-touch, encouraging the Faroese to “just eat something else” even though farming is difficult and imports are arguably more harmful for the environment
-- 
+- Portrayal of the anti-whaling protestors as ridiculous and out-of-touch, encouraging the Faroese to “just eat something else” even though farming is difficult and imports are arguably more harmful for the environment
+- Defensiveness and pride around whaling, and how whaling symbolizes tradition and pre-industrialization
+- The drivers of climate change are not necessarily those who feel its effects - here, 
