@@ -234,7 +234,7 @@ pinned: true
 
 **First phase of review**
 
-- [ ] **Pre-class videos**
+- [ ] **Watch pre-class videos**
 - [ ] **Compile full notes on Module 3 & 4**
 - [ ] **Identify pain points and supplement with videos**
   - [ ] Review old exams
