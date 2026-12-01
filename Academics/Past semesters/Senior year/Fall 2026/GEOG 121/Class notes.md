@@ -975,4 +975,4 @@
 
 **Summary**
 
-- In the Faroe Islands, old and new voices clash over whaling practices. Recent research shows that pilot whale meat now includes dangerous levels of mercury, a result of increased fossil fuel usage across the world. 
+- In the Faroe Islands, old and new voices clash over whaling practices. Recent research shows that pilot whale meat now includes dangerous levels of mercury, a result of increased fossil fuel usage across the world.  doctor recommends that the 
