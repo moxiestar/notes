@@ -975,4 +975,9 @@
 
 **Summary**
 
-- In the Faroe Islands, old and new voices clash over whaling practices. Recent research shows that pilot whale meat now includes dangerous levels of mercury, a result of increased fossil fuel usage across the world.  doctor recommends that the 
+- In the Faroe Islands, old and new voices clash over whaling practices. Recent research shows that pilot whale meat now includes dangerous levels of mercury, a result of increased fossil fuel usage across the world. The doctor recommends that the locals avoid eating whale, but for the fishermen, it is a major part of their tradition and culture. The main character, a fisherman with three children, has worryingly high levels of mercury in his blood, but is staunchly defensive about whaling
+
+**Key themes**
+
+-  Portrayal of the anti-whaling protestors as ridiculous and out-of-touch, encouraging the Faroese to “just eat something else” even though farming is difficult and imports are arguably more harmful for the environment
+- 
