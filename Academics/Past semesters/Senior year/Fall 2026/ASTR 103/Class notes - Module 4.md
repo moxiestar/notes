@@ -63,7 +63,8 @@
 
 - **Definition:** the faster you move, the slower time passes for you compared to someone at rest
 
-  - Time moves faster for someone on earth than for someone on a moving spaceship
+  - Time moves faster for someone on Earth than for someone on a moving spaceship
+    - In other words, less time passes overall on the spaceship
     - Note that the people on the spaceship think time is passing normally for them
 
 - **Equation**
