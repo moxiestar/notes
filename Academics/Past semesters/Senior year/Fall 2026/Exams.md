@@ -80,7 +80,7 @@ pinned: true
 
 ### ==🔵Final | December 4==
 
-**Format:** Multiple choice, short answer, and one essay
+**Format:** Multiple choice, short answer, and one essay (choice between globalization and pilot whales)
 
 **Content:** Everything so far
 
