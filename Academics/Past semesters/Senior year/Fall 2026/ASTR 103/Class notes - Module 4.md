@@ -14,6 +14,14 @@
 - **Is it possible that another technological civilization once inhabited Earth but left no discoverable remains?**
   - Yes!
 
+**What does a star need to foster life?**
+
+- It must be in a habitable zone
+- It must have planet(s) in its habitable zone
+- Its flares must be strong enough to produce abiogenesis but not strong enough to destroy ozone
+- It must be at least 5 billion years old
+- Its lifetime must be longer than 5 billion years
+
 **Suess Effect**
 
 - **Isotopes**
