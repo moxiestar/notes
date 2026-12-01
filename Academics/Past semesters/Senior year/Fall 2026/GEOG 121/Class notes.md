@@ -942,7 +942,7 @@
     - Artisanal system puts mining out of sight
   - **Labor is strongly connected to place**
     - No matter their location, remote AI workers will have to shift to the AI users’ timezone
-  - **Companies claim that “there is no alternative”** 
+  - **Companies claim that “there is no alternative”**
     - Workers are already unemployed, so global corporations leverage local economic desperation to poach workers
 - **Data centers**
   - **Physical facilities that store local data and computing machines**
@@ -970,3 +970,9 @@
         - In one Oregon town, data centers use a quarter of the city’s water
         - Data centers often rely on water in water-deficient, hot areas, while control is concentrated in central, high-income areas
       - **Energy use is projected to increase**
+
+## Lecture Thirty-One | The Pilots & The Whales
+
+**Summary**
+
+- In the Faroe Islands, old and new voices clash over whaling practices. Recent research shows that pilot whale meat now includes dangerous levels of mercury, a result of increased fossil fuel usage across the world. 
