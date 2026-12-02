@@ -60,6 +60,11 @@ pinned: true
 - [ ] **Practice exams (midterms + final)**
 - [ ] **Claude review (include class slides, notes, practice exam)**
 
+**Pain points**
+
+- Radial velocity orbit diagrams (exam 3, question 27)
+- 
+
 **Result:** ?
 
 # GEOG 121
