@@ -68,6 +68,10 @@ pinned: true
 - Star size/temperature (exam 2, question 1)
 - Atmospheric absorption/direction (exam 2, questions 23 and 30)
 
+**Key topics**
+
+- 
+
 **Result:** ?
 
 # GEOG 121
