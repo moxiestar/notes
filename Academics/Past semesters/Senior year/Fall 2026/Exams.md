@@ -91,9 +91,17 @@ pinned: true
   - Doppler shifting (and rules)
   - Exoplanet detection methods (radial, transit, gravitational, direct)
     - Remember to include what planet sizes/types each one detects
-  - 
+  - Types of planets
+  - Tidal locking
+  - Stellar flares
+  - Habitable zones
+  - Biosignatures
+  - Technosignatures
 - **Module 4**
-  - 
+  - Silurian Hypothesis
+  - Seuss Effect (and isotopes)
+  - Time dilation (and how time passes on spaceships)
+  - Alien artifacts (oumuamua, pareidolia, ventifacts, lunar riles, UFO sightings)
 
 **Result:** ?
 
