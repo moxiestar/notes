@@ -64,6 +64,8 @@ pinned: true
 
 - Radial velocity orbit diagrams (exam 3, question 27)
 - Star lifetimes (exam 3, questions 36 and 37)
+- Star size/temperature (exam 2, question 1)
+- Atmospheric absorption/direction (exam 2, questions 23 and 30)
 - 
 
 **Result:** ?
