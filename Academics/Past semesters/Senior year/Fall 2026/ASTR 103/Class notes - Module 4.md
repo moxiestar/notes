@@ -234,6 +234,8 @@
 - Coincided with the Siberian Traps, a major volcanic event
 - Global temperature went up 8 degrees and carbon levels increased
 
-The Sun’s lifetime
+**The Sun’s lifetime**
 
-- 
+- The sun only has so much time until it becomes a red giant 
+- We have roughly 1 billion years left until Earth leaves the Sun’s habitable zone and becomes too hot to support life
+- Uh oh…
