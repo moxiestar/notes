@@ -19,7 +19,7 @@
   - Sometimes light acts like it’s a wave
 - **Wavelength:** distance between adjacent peaks of the electric field
 - **Frequency:** number of times that the electric field vibrates up and down
-- **Speed of light** **= wavelength • frequency** (c = λf)**
+- **Speed of light** **= wavelength • frequency** (c = λf)
 - **Energy of a wave**
   - Energy of a photon is derived from E = hf
   - High frequencies (short wavelengths) have more energy than short frequencies (long wavelengths)
