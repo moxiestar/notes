@@ -63,6 +63,7 @@ pinned: true
 **Pain points**
 
 - Radial velocity orbit diagrams (exam 3, question 27)
+- Star lifetimes (exam 3, questions 36 and 37)
 - 
 
 **Result:** ?
