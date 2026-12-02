@@ -34,6 +34,8 @@
 
 **Spectroscopy**
 
+[[20141113-135829263-4439-orifig4 (1).gif]]
+
 - **Study of the spectrum of light produced by an object**
   - Note that the light you see depends on your location relative to the object
 - **Continuous spectrum:** seen when a hot, dense object gives off light at all wavelengths

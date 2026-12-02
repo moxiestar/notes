@@ -79,7 +79,18 @@ pinned: true
   - Kepler’s Laws
 - **Module 2**
   - Spectra (with diagrams)
+  - Light spectrum (with wavelength values)
+  - Absorption vs emission for electrons
+  - ==🔴Blackbody diagrams and spectral curves==
+  - Luminosity equation for blackbodies
+  - Temperature equation for blackbodies
+  - HR diagrams
+  - Star lifetime & growth trajectory
+  - Light absorption/emission in the atmosphere
 - **Module 3**
+  - Doppler shifting (and rules)
+  - Exoplanet detection methods (radial, transit, gravitational, direct)
+    - Remember to include what planet sizes/types each one detects
   - 
 - **Module 4**
   - 
