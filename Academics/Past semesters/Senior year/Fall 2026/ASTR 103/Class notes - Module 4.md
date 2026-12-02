@@ -73,7 +73,7 @@
 
 **Spaceflight with AI**
 
-- If we send AI probes out into space, the total number of spaceprobes follows the pattern $2^n -1$ as they reach new galaxies and multiply
+- If we send AI probes out into space, the total number of spaceprobes follows the pattern $2^n -1$ as they reach new star systems and multiply
 - What the fuck is he talking about
 
 **Fermi paradox**
@@ -97,6 +97,7 @@
   - **How much an ellipse deviates from a perfect circle**
     - e = 0 for a perfect circle
     - e = 1 for a squashed ellipse
+    - If e > 1, the object is not in orbit
 - **‘Oumuamua**
   - Hawaiian name for “messenger from afar arriving first”
   - **The first interstellar object ever discovered by humanity**
