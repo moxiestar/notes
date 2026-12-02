@@ -70,6 +70,9 @@ pinned: true
 
 **Key topics**
 
+- **Module 1**
+  - Timeline of life appearing on Earth
+  - Drake equation
 - 
 
 **Result:** ?
