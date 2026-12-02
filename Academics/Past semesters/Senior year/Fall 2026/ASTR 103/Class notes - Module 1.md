@@ -77,7 +77,7 @@
 
 ## **Lecture Three | Drake Equation**
 
-![{displaystyle N=R{}cdot f{mathrm {p} }cdot n{mathrm {e} }cdot f{mathrm {l} }cdot f{mathrm {i} }cdot f{mathrm {c} }cdot L}](https://wikimedia.org/api/rest_v1/media/math/render/svg/08459525b4c05af9b9e1748406e26ad869d9462d)
+$N = R_* · f_p · n_e · f_l · f_i · f_c · L$
 
 $N$: number of civilizations in the Milky Way that can communicate across interstellar distances (at least 1; must be a whole number)
 
