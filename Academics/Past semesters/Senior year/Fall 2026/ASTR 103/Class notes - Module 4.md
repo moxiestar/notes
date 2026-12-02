@@ -208,3 +208,19 @@
   - Report describes how a family was wakened by a bright light, then suffered swelling, vomiting, and black sores
   - These symptoms were most likely caused by radiation poisoning
     - But how could this have been possible? No one knows
+
+## Lecture Thirty-Five | Extinction
+
+**Extinction events**
+
+- So far there have been five mass-extinction events in Earth’s history
+- Four occurred due to climate change, and one due to asteroid impact
+
+**Asteroid impacts**
+
+- Small impacts are common across the Earth, but bigger impacts can cause major extinction
+- **The extinction of the dinosaurs occurred due to an asteroid impact**
+  - Energy of the impact was equivalent to 1 million of the largest nuclear bombs
+    - If that sounds bad, it is!
+  - Wildfires, sulfur dispersion, and material expulsion occurred 
+- How likely is it that a major asteroid impact will occur again?
