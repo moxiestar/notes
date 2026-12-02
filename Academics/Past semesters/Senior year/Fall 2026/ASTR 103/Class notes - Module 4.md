@@ -215,12 +215,25 @@
 
 - So far there have been five mass-extinction events in Earth’s history
 - Four occurred due to climate change, and one due to asteroid impact
+- Some people speculate that a supernova could cause a mass extinction 
 
 **Asteroid impacts**
 
 - Small impacts are common across the Earth, but bigger impacts can cause major extinction
 - **The extinction of the dinosaurs occurred due to an asteroid impact**
   - Energy of the impact was equivalent to 1 million of the largest nuclear bombs
-    - If that sounds bad, it is!
+    - “If that sounds bad, it is!”
   - Wildfires, sulfur dispersion, and material expulsion occurred 
 - How likely is it that a major asteroid impact will occur again?
+
+**Great Dying**
+
+- “You can already tell it was a great day”
+- Occurred at the end of the Permian Extinction
+- Sea creatures with carbon-based skeletons were most severely affected, as well as many mammals
+- Coincided with the Siberian Traps, a major volcanic event
+- Global temperature went up 8 degrees and carbon levels increased
+
+The Sun’s lifetime
+
+- 
