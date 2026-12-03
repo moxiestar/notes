@@ -927,7 +927,6 @@
     - She notes that undersea cables, which AI relies on, follow colonial routes
   - Rather than replacing old industrial methods, computing is used to increase productivity and intensify the depletion of environmental resources
     - Image generation uses more energy than it takes to charge your phone
-    - 
   - *AI is neither artificial nor intelligent*
 
 **Mapping the materiality of AI**
