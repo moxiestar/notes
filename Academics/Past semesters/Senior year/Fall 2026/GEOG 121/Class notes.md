@@ -923,8 +923,11 @@
     - Two-thirds of AI start-up funding comes from Big Tech
 - **Reading: Atlas of AI**
   - Crawford argues that AI is a registry for power, made up of labor, minerals, and energy
+    - She calls it a megamachine, referencing Mumford
+    - She notes that undersea cables, which AI relies on, follow colonial routes
   - Rather than replacing old industrial methods, computing is used to increase productivity and intensify the depletion of environmental resources
     - Image generation uses more energy than it takes to charge your phone
+    - 
   - *AI is neither artificial nor intelligent*
 
 **Mapping the materiality of AI**
