@@ -1,6 +1,6 @@
 # Final Exam Study Guide | Recall
 
-## Unit 1
+## Unit 1 ([[Academics/Past semesters/Senior year/Fall 2026/GEOG 121/Class notes - Unit 1]] | [[Academics/Past semesters/Senior year/Fall 2026/GEOG 121/Midterm Study Guide recall]])
 
 **Globalization**
 
@@ -312,15 +312,16 @@
 
 ---
 
-## Unit 2
+## Unit 2 ([[Academics/Past semesters/Senior year/Fall 2026/GEOG 121/Class notes - Unit 2]]) 
 
 **Logistics**
 
-- Organization of people, things, and information
+- Organization of people, things, and information, typically in a commercial or corporate setting, that prioritizes efficiency
 
 **Supply chain**
 
-- 
+- Chain of products, people, things, and information supplying finished goods
+- Note that there is a surplus of intermediate goods, like parts, as compared to finished goods
 
 **Containerization (Levinson)**
 
