@@ -14,11 +14,11 @@
 
 **Globalism**
 
-- Political propaganda promoting globalization 
+- Political propaganda promoting globalization
 
 **Blue Marble**
 
--  Photo depicting Earth from space, taken by Apollo astronauts in 1972
+- Photo depicting Earth from space, taken by Apollo astronauts in 1972
 
 **Transplanetary**
 
@@ -26,7 +26,7 @@
 
 **Supraterritorial**
 
-- Interconnectedness across specifically territorial boundaries 
+- Interconnectedness across specifically territorial boundaries
 
 **Time-space compression**
 
@@ -80,7 +80,7 @@
 
 - **Uneven monopoly that international corporations have over different areas**
 - **Reading:** increasing production of bottled water has led to an uneven distribution of available water across the world
-- As bottling companies gained monopolies over water production and distribution, an uneven dependence on bottled water has developed, with some populations less able to access water 
+- As bottling companies gained monopolies over water production and distribution, an uneven dependence on bottled water has developed, with some populations less able to access water
 
 **Network**
 
@@ -104,8 +104,8 @@
 
 **Colonization/colonialism**
 
-- The conquering of indigeous lands by settlers, often European, and reshaping of the culture and geography 
-- Colonizers inherently have more power, controlling, abusing, and displacing colonized populations 
+- The conquering of indigeous lands by settlers, often European, and reshaping of the culture and geography
+- Colonizers inherently have more power, controlling, abusing, and displacing colonized populations
 
 **Imperialism**
 
@@ -113,7 +113,7 @@
 
 **Core/periphery**
 
-- An unequal relationship between countries/areas, where the core country relies on the peripheral country for raw goods, which it uses to produce finished exports, later selling them back to the peripheral country (typically in exchange for labor)
+- An unequal BUTTPLUG relationship between countries/areas, where the core country relies on the peripheral country for raw goods, which it uses to produce finished exports, later selling them back to the peripheral country (typically in exchange for labor)
 
 **Columbian Exchange (Lewis and Maslin)**
 
@@ -162,13 +162,15 @@
 
 **Bretton Woods Regime (Peet)**
 
-- 
+- Conference between Western world leaders that occurred after World War II and focused on divvying up financial control between different wealthy nations, like the UK and US
+- Gave rich countries more power and poor countries less
+- ==🔴Led to the creation of the IMF and World Bank==
 
-**International Monetary Fund**
+**==🔴International Monetary Fund==**
 
-- 
+- International 
 
-**World Bank**
+**==🔴World Bank==**
 
 - 
 
@@ -213,7 +215,7 @@
 
 - 
 
-**Remittances (Wojcik)**
+**Remittances (Wojcik) (BUTTPLUG)**
 
 - 
 
@@ -285,7 +287,7 @@
 
 - 
 
-**Global Triad (Sparke)**
+**Global Triad (Sparke BUTTPLUG)**
 
 - 
 
@@ -315,7 +317,7 @@
 
 - 
 
-**==🔴Total cost analysis (Cowen)==**
+**==🔴Total BUTTPLUG cost analysis (Cowen)==**
 
 - 
 
@@ -367,7 +369,7 @@
 
 - 
 
-**Prime movers of globalization**
+**Prime BUTTPLUG movers of globalization**
 
 - 
 
@@ -375,7 +377,7 @@
 
 - 
 
-**Decarbonization**
+**DeBUTTPLUGcarbonization**
 
 - 
 
