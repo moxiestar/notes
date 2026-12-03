@@ -14,39 +14,39 @@
 
 **Globalism**
 
-- Political propaganda around globalization 
+- Political propaganda promoting globalization 
 
 **Blue Marble**
 
-- 
+-  Photo depicting Earth from space, taken by Apollo astronauts in 1972
 
 **Transplanetary**
 
-- 
+- Interconnectedness across the planet
 
 **Supraterritorial**
 
-- 
+- Interconnectedness across specifically territorial boundaries 
 
 **Time-space compression**
 
-- 
+- Shrinking of time and space as globalization advances: the planet seems smaller, and time seems quicker
 
 **Global sense of place (Massey)**
 
-- 
+- Understanding a specific place through a global lens, focusing on its uniformity or global connections
 
 **Differentiated mobility and power geometry (Massey)**
 
-- 
+- Differing ways in which globalization affects different populations, with some gaining power and mobility and others losing it
 
 **Cognitive vs. mental maps**
 
-- 
+- Cognitive maps are task- or action-related, while mental maps are simply internal maps
 
 **Global scapes (Appadurai)**
 
-- 
+- Appadurai’s five global scapes relate to flows of information, things, and people across the globalized world: ideoscapes, technoscapes, mediascapes, financescapes, and ethnoscapes
 
 **Disjunctive flows (Appadurai)**
 
