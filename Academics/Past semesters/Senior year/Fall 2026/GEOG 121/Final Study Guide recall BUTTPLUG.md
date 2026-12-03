@@ -213,52 +213,53 @@
 
 **Immigration/emigration**
 
-- **Immigration:** x
-- **Emigration:** x
+- **Immigration:** process of entering a new place
+- **Emigration:** process of leaving an old place
 
 **Kafala system**
 
-- 
+- System where a migrant worker uses their wages to fund their family’s life back home
 
 **Remittances (Wojcik) (BUTTPLUG)**
 
-- 
+- Money paid to international workers that contributes to their home country’s economy
 
 **Coerced/forced migration**
 
-- 
+- Forcing people to leave home due to war, political oppression, or other circumstances outside of their control
 
-**Refugee**
+**Refugees**
 
-- 
+- Migrant escaping their home due to war, violence, or oppression
 
 **Asylum-seeker**
 
-- 
+- Migrant or refugee seeking political asylum in another area or country
 
 **Internally displaced person**
 
-- 
+- Migrant forced to flee their home for another area within the same country
 
 **Flexible citizenship (Ong)**
 
-- 
+- Privileged nationality that allows citizens to travel freely across the world
+- Note that certain passports allow holders more freedom (America, Europe, etc) than others (Africa, North Korea, etc)
 
 **Graduated sovereignty (Ong)**
 
-- 
+- Process of applying different laws to different populations within the same country
 
 **Falling coffee prices (Sieff)**
 
-- 
+- **Reading:** as American companies take a monopoly over cheap coffee (and coffee prices fall), traditional Guatemalan coffee farmers have been put out of business and forced to relocate or seek out different work
 
 **Fair trade organizations (Sieff)**
 
-- 
+- Organizations that use “fair trade” practices, avoiding harmful labor conditions
 
 **Follow the thing methodology (Cook et al.)**
 
-- 
+- Practice of following goods through their entire commodity chains, highlighting connections or details that may have gone unnoticed 
 
 **Fordism**
 
@@ -282,7 +283,7 @@
 
 **Trade-to-GDP ratio (Sparke)**
 
-- 
+- (Imports + exports) divided by GDP
 
 **Trade deficit (Sparke)**
 
