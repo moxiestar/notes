@@ -50,31 +50,31 @@
 
 **Disjunctive flows (Appadurai)**
 
-- 
+- Appadurai’s theory that, because globalization has affected different parts of the world differently, the flow of information, things, and people is often uneven or unequal: not all people can access the same places, and not all ideas can reach the same areas
 
 **Geography**
 
-- 
+- The understanding and shaping of the world through maps
 
-**Space**
+**==🔴Space (people-related)==**
 
-- 
+- Geographic relationships that link people and places
 
 **Absolute location**
 
-- 
+- Location understood through quantitative measurements or coordinates
 
 **Latitude/parallels**
 
-- 
+- Lines running the width of the Earth
 
 **Longitude/meridian**
 
-- 
+- Lines running the length of the Earth
 
 **Relative location**
 
-- 
+- Location understood through relative proximity or significance
 
 **Geographic unevenness (Coe et al.)**
 
@@ -88,7 +88,7 @@
 
 - 
 
-**Place**
+**==🔴Place (objective)==**
 
 - 
 
