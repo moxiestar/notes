@@ -299,15 +299,16 @@
 
 **Global Triad (Sparke BUTTPLUG)**
 
-- 
+- Three central global powers that control much of the world (North America, Western Europe, and Northern Asia)
 
-**Vertical/horizontal integration (Sparke)**
+**==🔴Vertical/horizontal integration (Sparke)==**
 
-- 
+- Vertical integration prioritizes keeping all aspects of business under one roof, while horizontal integration prioritizes outsourcing 
 
 **World’s factory floor & import reliance (Robles, Chang, Gamio)**
 
-- 
+- Increasing reliance on internationally produced imports in fashion and home goods
+- Note that some countries have higher levels of import reliance than others
 
 ---
 
@@ -315,7 +316,7 @@
 
 **Logistics**
 
-- 
+- Organization of people, things, and information
 
 **Supply chain**
 
@@ -545,7 +546,7 @@
 
 - 
 
-**==🔴Data center==**
+**Data center**
 
 - 
 

@@ -985,4 +985,4 @@
 - Defensiveness and pride around whaling, and how whaling symbolizes tradition and pre-industrialization
 - The drivers of climate change are not necessarily those who feel its effects - here, mercury levels have increased due to fossil fuels, not because of anything the Faroese have directly done
 - Related, climate change is felt differently across the world, and even in places where effects are similar, people will respond differently
-- The doctor acts as a bridge between modernity and tradition, aware that many of the Faroese resent him, but feeling a responsibility to warn them 
+- The doctor acts as a bridge between modernity and tradition, aware that many of the Faroese resent him, but feeling a responsibility to warn them
