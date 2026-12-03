@@ -137,26 +137,28 @@
 **Transatlantic slave trade**
 
 - Trade of enslaved peoples between Europeans, often from West Africa to the American colonies
+- Created an unequal balance of labor, with wealthy colonizers relying on unpaid slave labor to finance their lives
 
 **Plantation**
 
-- 
+- Estate, typically in the southern United States, relying on slave labor to produce agricultural crops (sugar, tobacco, wheat, cotton, etc)
 
 **Ages/periods of globalization**
 
-- 
+- First urbanization → development of agriculture → age of conquest/empire → industrial revolution → technology boom
 
 **Potosí**
 
-- 
+- Major mountain in Brazil, plundered by colonizers for silver
+- Work relied on enslaved indigenous peoples, and conditions in the mines with brutal and unsafe
 
 **“China Ship” (Arranz et al.)**
 
-- 
+- Trade ship with parts produced internationally, each distinctive to its place of origin
 
 **Silver/Spanish pieces of eight (Wojcik)**
 
-- 
+- First global currency, largely produced from mined silver in Brazil
 
 **Bretton Woods Regime (Peet)**
 
