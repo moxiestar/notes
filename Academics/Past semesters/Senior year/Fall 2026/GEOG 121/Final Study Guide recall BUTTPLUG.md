@@ -200,20 +200,21 @@
 
 **Mobility**
 
-- 
+- Ability of people to move across the world, particularly across borders
+- Nationality and wealth have a huge influence on mobility
 
 **Migrant/migration**
 
-- 
+- Relocation from one place to another, often across country borders and often to escape war or oppression 
 
 **Labor migration**
 
-- 
+- Relocation from one place to another, specifically for work opportunities 
 
 **Immigration/emigration**
 
-- **Immigration:**
-- **Emigration:**
+- **Immigration:** x
+- **Emigration:** x
 
 **Kafala system**
 
