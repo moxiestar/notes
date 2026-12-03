@@ -78,19 +78,22 @@
 
 **Geographic unevenness (Coe et al.)**
 
-- 
+- Uneven and unequal conditions across globalized geography
 
 **Network**
 
-- 
+- Connected set of nodes representing information, things, and/or people
+- **Distributed network:** network with individually connected nodes
+- **Decentralized network:** network with several central connection points
+- **Centralized network:** network with one central connection point
 
 **Scale**
 
-- 
+- Quantitative measurement of geographical size
 
 **==🔴Place (objective)==**
 
-- 
+- Geographical location 
 
 **Territory**
 
