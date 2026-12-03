@@ -93,31 +93,36 @@
 
 **==🔴Place (objective)==**
 
-- Geographical location 
+- Geographical location separate from human understanding
 
 **Territory**
 
-- 
+- A clearly defined area with a central authority, a governed population, and a border
+- First modern understanding of state/territory was defined in the Treaty of Westphalia
 
 **Colonization/colonialism**
 
-- 
+- The conquering of indigeous lands by settlers, often European, and reshaping of the culture and geography 
+- Colonizers inherently have more power, controlling, abusing, and displacing colonized populations 
 
 **Imperialism**
 
-- 
+- Governance focused on consolidated royal power, the image of a superior empire, and conquering of other lands
 
 **Core/periphery**
 
-- 
+- An unequal relationship between countries/areas, where the core country relies on the peripheral country for raw goods, which it uses to produce finished exports, later selling them back to the peripheral country (typically in exchange for labor)
 
 **Columbian Exchange (Lewis and Maslin)**
 
-- 
+- Exchange of people, goods, information, and diseases that occurred between Europe and the Americas after Columbus and Spanish conquerers settled in North/South America
+- The Columbian Exchange came at a huge detriment to the indigenous American populations, who had no defense against European forces or diseases
+- European colonizers raped, enslaved, and killed countless natives, plundering the land for silver and other valuable goods
 
 **Demographic collapse and climate change (Lewis and Maslin)**
 
-- 
+- As a result of European colonization in the Americas, millions of indigenous peoples died
+- Indigenous lands originally used for farming grew into forests and jungles, dramatically changing the amount of carbon in the atmosphere. This resulted in a global drop in temperature
 
 **Ecological imperialism**
 
