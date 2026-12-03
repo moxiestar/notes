@@ -1,5 +1,7 @@
 # Final Exam Study Guide | Recall
 
+## Unit 1
+
 **Globalization**
 
 - Active spread of information and ubiquity across the world
@@ -162,37 +164,39 @@
 
 **Bretton Woods Regime (Peet)**
 
-- Conference between Western world leaders that occurred after World War II and focused on divvying up financial control between different wealthy nations, like the UK and US
+- Conference between Western world leaders that occurred after World War II and focused on divvying up financial control between different wealthy nations, like the UK and US, to rebuild the world after the war
 - Gave rich countries more power and poor countries less
 - ==🔴Led to the creation of the IMF and World Bank==
 
 **==🔴International Monetary Fund==**
 
-- International 
+- Controls international debt and exchange rates
 
 **==🔴World Bank==**
 
-- 
+- Finances projects in developing countries
 
-**United Nations Security Council**
+**==🔴United Nations Security Council==**
 
-- 
+- Branch of the UN that manages financial security
 
-**Structural Adjustment Programs**
+**==🔴Structural Adjustment Programs==**
 
-- 
+- Strict financial reforms introduced after the 1980s economic crisis, focused on restricting social services, removing tariffs, and increasing debt
+- Note that the Volcker Shock implemented higher interest rates to combat inflation 
 
-**US Dollar**
+**==🔴US Dollar==**
 
-- 
+- Main global currency, and the currency of the IMF, World Bank, and global exchange
+- Because America controls the US dollar, and the dollar is so ubiquitous, they have a huge influence over global finance 
 
 **Third World Debt Crisis**
 
-- 
+- Rising levels of debt in poor Third World countries
 
 **Economic sanctions (Stein and Cocco)**
 
-- 
+- Sanctions, like tariffs, are a form of economic warface, punishing other countries in the hopes of influencing or controlling them
 
 **Mobility**
 
@@ -300,6 +304,8 @@
 - 
 
 ---
+
+## Unit 2
 
 **Logistics**
 
