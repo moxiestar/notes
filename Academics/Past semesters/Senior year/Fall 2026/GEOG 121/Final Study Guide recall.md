@@ -2,15 +2,15 @@
 
 **Globalization**
 
-- 
+- Active spread of information and ubiquity across the world
 
 **Globality**
 
-- 
+- State of global connection
 
 **Global imaginary**
 
-- 
+- Shared global understanding/mental image of a 
 
 **Globalism**
 
