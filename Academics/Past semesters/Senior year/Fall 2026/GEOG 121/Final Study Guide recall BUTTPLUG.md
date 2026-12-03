@@ -259,39 +259,43 @@
 
 **Follow the thing methodology (Cook et al.)**
 
-- Practice of following goods through their entire commodity chains, highlighting connections or details that may have gone unnoticed 
+- Practice of following goods through their entire commodity chains, highlighting connections or details that may have gone unnoticed by simpy focusing on the start and endpoints
 
 **Fordism**
 
-- 
+- Production model developed by Henry Ford, focusing on standardization, factory lines, and mass production of parts 
+- Ford pushed extended working hours, speed of labor, and poorer conditions
 
 **Scientific management**
 
-- 
+- Measurements used by Ford Motors to quantify the fastest way to assemble parts
 
 **Universal Product Code (1974)**
 
-- 
+- Barcode used to identify products for sale, including critical information about the product and price
 
 **Walmart**
 
-- 
+- Logistics empire developed by the Walton family
+- Strategically opened massive distribution centers and superstores in the South and Midwest, where wages are lower and labor laws more lax
+- Enabled lower prices and greater amounts of goods
 
 **Commodity/commodification**
 
-- 
+- **Commodity:** thing/service that can be exchanged for money 
+- **Commodification:** transforming a thing/service into something that can be bought and sold
 
 **Trade-to-GDP ratio (Sparke)**
 
 - (Imports + exports) divided by GDP
 
-**Trade deficit (Sparke)**
+**==🔴Trade deficit (Sparke)==**
 
-- 
+- Value of exports minus the value of imports
 
 **Commodity chain (Sparke)**
 
-- 
+- Chain following the production, distribution, and consumption of a commodity
 
 **Global Triad (Sparke BUTTPLUG)**
 
