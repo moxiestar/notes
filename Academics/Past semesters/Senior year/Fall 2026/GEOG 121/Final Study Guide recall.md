@@ -10,11 +10,11 @@
 
 **Global imaginary**
 
-- Shared global understanding/mental image of a 
+- Shared global understanding/mental image (of a concept, corporation, etc)
 
 **Globalism**
 
-- 
+- Political propaganda around globalization 
 
 **Blue Marble**
 
