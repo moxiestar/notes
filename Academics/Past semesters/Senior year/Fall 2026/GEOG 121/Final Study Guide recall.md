@@ -76,9 +76,11 @@
 
 - Location understood through relative proximity or significance
 
-**Geographic unevenness (Coe et al.)**
+**==🔴Geographic unevenness (Coe et al.)==**
 
-- Uneven and unequal conditions across globalized geography
+- **Uneven monopoly that international corporations have over different areas**
+- **Reading:** increasing production of bottled water has led to an uneven distribution of available water across the world
+- As bottling companies gained monopolies over water production and distribution, an uneven dependence on bottled water has developed, with some populations less able to access water 
 
 **Network**
 
@@ -124,17 +126,17 @@
 - As a result of European colonization in the Americas, millions of indigenous peoples died
 - Indigenous lands originally used for farming grew into forests and jungles, dramatically changing the amount of carbon in the atmosphere. This resulted in a global drop in temperature
 
-**Ecological imperialism**
+**==🔴Ecological imperialism==**
 
-- 
+- Negative impact of European conquest on indigenous American lands
 
-**Ecological windfall**
+**==🔴Ecological windfall==**
 
-- 
+- Positive impact of European conquest on European trade: because Europe could outsource the production of raw materials to its colonies, it could now focus on producing finer goods
 
 **Transatlantic slave trade**
 
-- 
+- Trade of enslaved peoples between Europeans, often from West Africa to the American colonies
 
 **Plantation**
 
