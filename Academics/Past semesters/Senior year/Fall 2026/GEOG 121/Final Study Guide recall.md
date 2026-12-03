@@ -6,7 +6,7 @@
 
 **Globality**
 
-- State of global connection
+- State of global connection, especially from a social perspective
 
 **Global imaginary**
 
