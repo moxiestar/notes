@@ -589,31 +589,36 @@
 **Colonial telegraph routes**
 
 - Traditional telegraph routes around the globe, serving wealthy European and American customers
-- Undersea cable networks have been overlaid atop 
+- Undersea cable networks have been overlaid atop the colonial telegraph routes, reinforcing preexisting structures of media power
 
 **Global internet access**
 
-- 
+- Internet access, despite seeming ubiquitous, is uneven across the globe
+- Almost everybody in the Americas, Europe, and Asia has access to the internet, but countries in Africa have much lower access rates, only 50% at most
+- Though this number has gone up overall, there’s still a huge disparity
 
 **Internet shutdowns**
 
-- 
+- Shutdowns of the internet? Why is this on here
 
 **==🔴Cloud as a factory (Ensmenger)==**
 
-- 
+- Digital infrastructures and networks that support complex powerful companies
 
 **Data center**
 
-- 
+- Large, often windowless buildings, usually located in rural areas, where vast amounts of computing structures are stored
+- Since the advent of generative AI, the number of data centers has grown exponentially, and they have become increasingly controversial: they’re loud, they use a huge amount of energy, and they harm the rural communities they’re placed in
+- One of the more famous and important data centers is a major building in Manhattan, once the headquarters of Western Union
 
 **Starlink and low Earth orbit (Satariano et al.)**
 
-- 
+- Starlink satellites orbit the Earth, providing internet connectivity to remote areas where undersea cables are not accessible 
+- Created and produced by Elon Musk
 
 **==🔴Private control of infrastructure (Satariano et al.)==**
 
-- 
+- Infrastructures are often controlled by private companies
 
 **High-frequency trading (Wójcik et al.)**
 
