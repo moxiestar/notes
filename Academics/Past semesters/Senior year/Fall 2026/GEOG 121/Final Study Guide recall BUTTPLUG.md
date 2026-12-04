@@ -429,8 +429,7 @@
 
 **==🔴Petrochemicals (Hanieh)==**
 
-- Petrochemical feedstocks are the raw chemicals derived from oils and natural gasses, used to make finished petroleum-based goods like cosmetics, plastic bags, etc
-- **Main feedstocks:** naphtha, methane, ethane, propane, butane
+- Basic chemicals derived from oil used to produce more complex goods… see below??
 
 **==🔴Synthetic world (Hanieh)==**
 
@@ -438,7 +437,7 @@
 
 **Plastics**
 
-- Stuff made from plastic Do not fucking piss me off right now I have a Toyota Corolla and $6000 and nothing to lose
+- Stuff made from plastic
 
 **==🔴Resource nationalism (Seth)==**
 
@@ -450,11 +449,12 @@
 
 **==🔴Petrochemical feedstock (Aluckal et al.)==**
 
-- 
+- Petrochemical feedstocks are the raw chemicals derived from oils and natural gasses, used to make finished petroleum-based goods like cosmetics, plastic bags, etc
+- **Main feedstocks:** naphtha, methane, ethane, propane, butane
 
 **Transnational corporation (TNC) (Dicken)**
 
-- 
+- Corporation with ties and influence across the world
 
 **Foreign direct investment (FDI) (Dicken)**
 
