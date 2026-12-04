@@ -80,7 +80,7 @@
     - Crisis around the ubiquity of plastics
     - Resulting partially from widespread plastic toys
       - Barbie, Cars, etc
-    - Plaastic is a part of our imaginary
+    - Plastic is a part of our imaginary
   - **Mass automobility**
     - Our societies, especially in America, have become car-dependent, with suburban, unwalkable neighborhoods
     - Huge effects on politics, culture, energy usage, and mobility

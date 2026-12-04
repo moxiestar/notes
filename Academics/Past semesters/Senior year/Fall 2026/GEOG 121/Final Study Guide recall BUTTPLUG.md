@@ -366,13 +366,16 @@
 
 - Fuels, like oil, derived from natural resources that are generally detrimental to the environment
 - Most of our energy relies on fossil fuels, despite efforts to pivot to more renewable energy sources
+- Note that the US military is the greatest global consumer of fossil fuels
 
 **Per capita energy consumption**
 
 - Breaking energy consumption down by country reveals that richer, more powerful countries consume far more energy than poorer countries
+- The US is one of the main consumers of global energy
 
 **Oil**
 
+- Oil, or petroleum, is extracted to produce almost everything we use in the modern world: gas, plastics, cosmetics, etc
 - 
 
 **Proven reserves**
