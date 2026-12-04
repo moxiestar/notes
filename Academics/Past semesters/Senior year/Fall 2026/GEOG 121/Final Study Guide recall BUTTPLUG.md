@@ -511,7 +511,7 @@
 
 **Bretton Woods (Sparke)**
 
-- 
+- FLOAT MEANS DETERMINED BY SUPPPLY AND DEMEAD REMEMBER THIS
 
 **Structural adjustment (Sparke)**
 
