@@ -129,10 +129,9 @@ pinned: true
 
 **Things to review**
 
-- [ ] Flashcards (Quizlet)
-- [ ] Catch up on readings
-- [ ] Claude review (notes, interactive tests)
-- [ ] Study guide (fill out in Octarine)
+- [x] Catch up on readings
+- [x] Claude review (notes, interactive tests)
+- [x] Study guide (fill out in Octarine)
 
 **Result:** ?
 
