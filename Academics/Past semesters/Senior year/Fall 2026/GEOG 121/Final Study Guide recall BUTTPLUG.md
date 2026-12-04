@@ -421,6 +421,7 @@
 **==🔴Crude capitalism (Hanieh)==**
 
 - Idea that oil provides the foundation for Western capitalism 
+- “Commodities are a byproduct of energy consumption”
 
 **Energy transition (Hanieh)**
 
@@ -430,7 +431,7 @@
 
 - Petrochemical feedstocks are elements that make up oil
 
-**Synthetic world (Hanieh)**
+**==🔴Synthetic world (Hanieh)==**
 
 - Prevalence of synthetic or plastic-based goods in society
 
