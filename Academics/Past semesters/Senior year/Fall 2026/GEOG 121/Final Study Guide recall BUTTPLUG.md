@@ -387,11 +387,13 @@
 
 **==🔴Fracking==**
 
-- Method of extracting oil from the ground 
+- Method of extracting oil from rocky land that involves creating small explosions to bring the oil to the surface… I think
+- Controversial due to environmental pollution and potential seismic harm (no duh)
 
 **Peak oil**
 
-- 
+- The state at which the maximum amount of oil reserves will have been extracted and used
+- Due to the vast amount of oil on Earth, however, it is likely that we will never reach peak oil - at least not before we go extinct
 
 **Petroculture**
 
