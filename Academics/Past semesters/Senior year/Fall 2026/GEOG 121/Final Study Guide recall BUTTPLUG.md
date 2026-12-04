@@ -397,11 +397,12 @@
 
 **Petroculture**
 
-- 
+- Culture based around the consumption and production of oil, from car-centric geography to plastic goods 
+- Oil has become part of the global imaginary, with many popular toys and franchises revolving around plastic (Barbie, Cars, etc)
 
 **Automobility**
 
-- 
+- Societal reliance on cars: neighborhoods becoming increasingly unwalkable, infrastructure prioritizing car transport over public transport, 
 
 **Prime BUTTPLUG movers of globalization**
 
