@@ -618,47 +618,56 @@
 
 **==🔴Private control of infrastructure (Satariano et al.)==**
 
-- Infrastructures are often controlled by private companies
+- Infrastructures are mostly controlled by private companies
 
 **High-frequency trading (Wójcik et al.)**
 
-- 
+- Extremely fast trading performed by algorithms on the stock market, far exceeding the speed of human trading
+- Allows the investors that use them to make more money more quickly
 
 **Flash Crash (Meerman)**
 
-- 
+- A flash crash is a sudden plummet in the stock market, playing out on the scale of minutes or hours
+- The 2010 Flash Crash is a prominent example, with an extremely sudden crash occurring due to high-frequency trading of contracts
+- The crash was initially blamed on a certain firm, but analysts believe it was actually due to another, unidentified firm
 
-**==🔴Planetary costs (Crawford)==**
+**Planetary costs (Crawford)**
 
-- 
+- Huge costs to the planet of the extraction of materials required for modern commodities and networks
 
 **Extraction (Crawford)**
 
-- 
+- Extraction, typically by mining, of resources from below the surface of the Earth
+- Often focuses on precious metals or rare Earth elements
+- Conditions are brutal and often involve child labor
 
 **Rare earth elements (Crawford)**
 
-- 
+- Rare Earth elements are regularly mined to produce modern commodities, like our phones
 
-**==🔴Data labeling (Dosunmu & Waithira)==**
+**Data labeling (Dosunmu & Waithira)**
 
-- 
+- Labelling of data by humans to help train AI models
 
-**==🔴Digital colonialism (Dosunmu & Waithira)==**
+**Digital colonialism (Dosunmu & Waithira)**
 
-- 
+- Despite the belief that AI is completely artificial, humans are typically behind its training, and often work in terrible conditions
+- Workers in the Phillipines and Africa are often employed to train and refine AI models 
+- Regardless of their location, workers must operate on the time zone of the AI model and its customers
 
 **Data Center Alley**
 
-- 
+- Corridor in the Virginia area with a huge amount of data centers, many with generators on site
 
 **AI power demand**
 
-- 
+- Vast power demand required by AI
+- Millions of homes could be powered with the energy it takes to maintain AI servers
+- Data centers rely on water to cool AI systems, even though they are often located in water-deficient areas
 
 **==🔴Hyperscalers (Stylianou et al.)==**
 
-- 
+- Firms running cloud infrastructure at a massive scale, like Amazon or Google
 
 **==🔴Water stress (Stylianou et al.)==**
 
@@ -666,7 +675,7 @@
 
 **GPUs (Satariano et al.)**
 
-- 
+- Small chips capable of performing multiple complex operations at once, necessary for the complexity and speed of generative AI 
 
 **==🔴Computing divide (Satariano et al.)==**
 
