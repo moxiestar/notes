@@ -327,14 +327,15 @@
 
 - Increasing use of containers to ship goods across the world
   - 90% of goods are moved via maritime travel 
-  - 
+  - The spread of containers and container shipping began in the 1950s
+  - Now, shipping companies use flags of convenience to base their ships in less restricted areas, stricting labor laws and regulations 
 - Containerships have grown exponentially in size since containers became the standard for maritime shipping
-- The standardization of containers involved the creation of the twenty-foot-unit
+- The standardization of containers involved the creation of the twenty-foot-unit, an Imperial unit (symbolizing American dominance over global trade)
 - The ubiquity of containerships and the technology they ushered in replaced manual labor
 
 **Revolution in logistics (Cowen)**
 
-- 
+- Logistics 
 
 **==🔴Total BUTTPLUG cost analysis (Cowen)==**
 
@@ -342,7 +343,8 @@
 
 **Chokepoint**
 
-- 
+- Point where the flow of information, goods, or people is blocked
+- Often used in the context of shipping
 
 **==🔴Maritime chokepoints (Milne et al.)==**
 
@@ -350,11 +352,12 @@
 
 **==🔴Strait of Hormuz==**
 
+- Small strait in the Middle East necessary for maritime shipping
 - 
 
 **==🔴Strait of Malacca (Milne et al.)==**
 
-- 
+- I remember this but not really
 
 **Fossil fuels**
 
