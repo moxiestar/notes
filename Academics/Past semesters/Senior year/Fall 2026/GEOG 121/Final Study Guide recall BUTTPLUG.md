@@ -337,7 +337,8 @@
 
 **Revolution in logistics (Cowen)**
 
-- 
+- Reading: 
+- Transformation of logistics with military philosophy
 
 **==🔴Total BUTTPLUG cost analysis (Cowen)==**
 
