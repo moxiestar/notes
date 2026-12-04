@@ -376,15 +376,17 @@
 **Oil**
 
 - Oil, or petroleum, is extracted to produce almost everything we use in the modern world: gas, plastics, cosmetics, etc
-- 
+- Oil extraction is often a point of conflict, since oil only exists in some areas of the world
+- Some countries have their own oil, while others rely on oil imports 
 
 **Proven reserves**
 
-- 
+- The amount of oil reserves that can be statistically proven to exist
+- Duh, why is this in the fucking study guide
 
 **==🔴Fracking==**
 
-- 
+- Method of extracting oil from the ground 
 
 **Peak oil**
 
