@@ -500,8 +500,8 @@
 
 **Global Financial Crisis (Tooze)**
 
-- Which one?
-- A loss of asset value that has a major global influence (COVID crisis, 2008 crisis, Great Depression)
+- 2008 Stock Market Crash occurred due to lack of credit and risky mortgages, leading the American real estate market to crash, which had huge global economic effects
+- Kickstarted by the Lehman Brothers going bankrupt, which caused the housing bubble to burst
 
 **Transatlantic financial system (Tooze)**
 
@@ -611,6 +611,7 @@
 **==🔴Cloud as a factory (Ensmenger)==**
 
 - Industrial infrastructures and resources (data centers, water, minerals, labor, etc) that support complex powerful companies
+- Arguing that even digital companies are not solely digital, relying on physical resources
 
 **Data center**
 
