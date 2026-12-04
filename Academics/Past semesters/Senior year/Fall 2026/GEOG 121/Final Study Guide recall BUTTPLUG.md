@@ -317,6 +317,7 @@
 **Logistics**
 
 - Organization of people, things, and information, typically in a commercial or corporate setting, that prioritizes efficiency
+- Modern logistics originated in the military administration 
 
 **Supply chain**
 
@@ -335,7 +336,7 @@
 
 **Revolution in logistics (Cowen)**
 
-- Logistics 
+- Not sure 
 
 **==🔴Total BUTTPLUG cost analysis (Cowen)==**
 
@@ -353,7 +354,7 @@
 **==🔴Strait of Hormuz==**
 
 - Small strait in the Middle East necessary for maritime shipping
-- 
+- Blocked 
 
 **==🔴Strait of Malacca (Milne et al.)==**
 
