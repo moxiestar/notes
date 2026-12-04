@@ -326,9 +326,11 @@
 **Containerization (Levinson)**
 
 - Increasing use of containers to ship goods across the world
+  - 90% of goods are moved via maritime travel 
+  - 
 - Containerships have grown exponentially in size since containers became the standard for maritime shipping
 - The standardization of containers involved the creation of the twenty-foot-unit
-- The ubiquity of containerships and the technology they ushered in replaced 
+- The ubiquity of containerships and the technology they ushered in replaced manual labor
 
 **Revolution in logistics (Cowen)**
 

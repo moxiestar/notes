@@ -23,7 +23,7 @@
     - **1960s:** ISO established twenty-foot-equivalent-unit (TEU) for containers
       - A forty-foot-equivalent-unit has now been introduced as well
       - **This system is Imperial, not metric** - a symbol of American dominance in globalization
-  - **Technology and capcaity have increased over time**
+  - **Technology and capacity have increased over time**
     - **Maritime shipping capacity has increased exponentially over time**
       - Some ships are as long as a quarter-mile, and too wide to fit through the Panama Canal
       - They produce millions of tons of CO2CO2 every day, relying on bunker fuel (the dirtiest, most toxic fuel)
