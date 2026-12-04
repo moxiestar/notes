@@ -410,7 +410,7 @@
 
 **Military fuel consumption**
 
-- The US military is the greatest global consumer of fossil fuels, greater than major countries, using some trillion tons a year
+- The US military is the greatest global consumer of fossil fuels, greater than major countries, using some million gallons a day
 - Much of the fuel is used during transportation of aircraft or of more fuel 
 
 **DeBUTTPLUGcarbonization**
@@ -425,7 +425,7 @@
 
 - 
 
-**Petrochemicals (Hanieh)**
+**==🔴Petrochemicals (Hanieh)==**
 
 - 
 
