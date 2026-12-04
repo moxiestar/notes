@@ -349,7 +349,7 @@
 
 **==🔴Maritime chokepoints (Milne et al.)==**
 
-- 
+- Points in shipping routes 
 
 **==🔴Strait of Hormuz==**
 
