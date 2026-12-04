@@ -430,7 +430,7 @@ pinned: true
 
 ### Friday, December 4
 
-- [ ] **GEOG 121: Final Exam (12:00)**
+- [x] **GEOG 121: Final Exam (12:00)**
 
 ### Tuesday, December 8
 
