@@ -382,7 +382,8 @@
 **Proven reserves**
 
 - The amount of oil reserves that can be statistically proven to exist
-- Duh, why is this in the fucking study guide
+  - Duh, why is this in the fucking study guide
+- Many of the world’s reserves are found in Venezeula, causing some obvious geopolitical tensions
 
 **==🔴Fracking==**
 
