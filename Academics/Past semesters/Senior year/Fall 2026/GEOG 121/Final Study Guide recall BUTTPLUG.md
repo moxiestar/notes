@@ -370,6 +370,7 @@
 
 **Per capita energy consumption**
 
+- Calculating a country’s energy consumption based on its population
 - Breaking energy consumption down by country reveals that richer, more powerful countries consume far more energy than poorer countries
 - The US is one of the main consumers of global energy
 
@@ -381,7 +382,7 @@
 
 **Proven reserves**
 
-- The amount of oil reserves that can be statistically proven to exist
+- The amount of oil reserves that can be statistically proven to be extractable
   - Duh, why is this in the fucking study guide
 - Many of the world’s reserves are found in Venezeula, causing some obvious geopolitical tensions
 
