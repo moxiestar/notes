@@ -151,16 +151,17 @@
 
 **Potosí**
 
-- Major mountain in Brazil, plundered by colonizers for silver
+- Major mountain in Bolivia, plundered by colonizers for silver
 - Work relied on enslaved indigenous peoples, and conditions in the mines with brutal and unsafe
 
 **“China Ship” (Arranz et al.)**
 
 - Trade ship with parts produced internationally, each distinctive to its place of origin
+- Led to an increased need for silver, pushing the globalization of Spanish currency (see below)
 
 **Silver/Spanish pieces of eight (Wojcik)**
 
-- First global currency, largely produced from mined silver in Brazil
+- First global currency, largely produced from mined silver in Bolivia
 
 **Bretton Woods Regime (Peet)**
 
@@ -178,7 +179,7 @@
 
 **==🔴United Nations Security Council==**
 
-- Branch of the UN that manages financial security
+- Branch of the UN that manages financial security and holds veto power over financial decisions
 
 **==🔴Structural Adjustment Programs==**
 
@@ -218,7 +219,7 @@
 
 **Kafala system**
 
-- System where a migrant worker uses their wages to fund their family’s life back home
+- System where a migrant relies on their employer for citizen
 
 **Remittances (Wojcik) (BUTTPLUG)**
 
@@ -603,11 +604,12 @@
 
 **Internet shutdowns**
 
-- Shutdowns of the internet? Why is this on here
+- Shutdowns of the internet by a government, typically to punish or exert control over its citizens
+- Think the shutdown in Iran
 
 **==🔴Cloud as a factory (Ensmenger)==**
 
-- Digital infrastructures and networks that support complex powerful companies
+- Industrial infrastructures and resources (data centers, water, minerals, labor, etc) that support complex powerful companies
 
 **Data center**
 
