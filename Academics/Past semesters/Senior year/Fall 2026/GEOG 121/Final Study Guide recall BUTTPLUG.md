@@ -415,7 +415,8 @@
 
 **DeBUTTPLUGcarbonization**
 
-- Effort to reduce use of fossil fuels and pivot to 
+- Effort to reduce use of fossil fuels and pivot to more sustainable energy sources, like wind or solar
+- Because peak oil is likely unreachable, decarbonization is critical to our survival
 
 **==🔴Crude capitalism (Hanieh)==**
 
@@ -423,11 +424,11 @@
 
 **Energy transition (Hanieh)**
 
-- 
+- Unfortunately, instead of renewable energy sources replacing traditional energy sources, they have been used in an additive manner: instead of reducing the amount of fossil fuels, we’re using more energy overvall
 
 **==🔴Petrochemicals (Hanieh)==**
 
-- 
+- Petrochemical feedstocks are elements that make up oil
 
 **Synthetic world (Hanieh)**
 
