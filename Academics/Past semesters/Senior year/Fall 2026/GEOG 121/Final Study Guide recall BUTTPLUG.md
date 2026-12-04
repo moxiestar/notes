@@ -337,8 +337,8 @@
 
 **Revolution in logistics (Cowen)**
 
-- Reading: 
-- Transformation of logistics with military philosophy
+- Reading: 1970s diagram of commercial logistics changed the modern understanding of logistics
+- New focus on logistics and organization in business, inspired by military logistics
 
 **==🔴Total BUTTPLUG cost analysis (Cowen)==**
 
