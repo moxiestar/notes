@@ -459,18 +459,19 @@
 
 - Corporations with ties and influence across the world, focusing on anything from fashion to technology to intelligence
 - TNCs are now the major movers of global power, accounting for much of the world’s financial activity
+- TNCs can develop by focusing on markets or focusing on assets
 - Note that the current model for global corporations grew out of the Dutch East India Company, which spread European influence across the world, often using military power to enforce law
 
 **Foreign direct investment (FDI) (Dicken)**
 
 - TNCs can be created via foreign direct investment, a special kind of investment that I assume is foreign and direct
-- Greenfield investment: creating completely new firms
-- Mergers and acquisitions: combining operations with a pre-existing firm
-- 
+- **Greenfield investment:** creating completely new firms
+- **Mergers and acquisitions:** combining operations with a pre-existing firm
+- **Strategic alliances:** working with another firm to boost operations
 
-**==🔴Geographical embeddedness (Dicken)==**
+**Geographical embeddedness (Dicken)**
 
-- 
+- Sense of place inherent to transnational corporations (think Walmart with Arkansas)
 
 **==🔴Webs of enterprise (Dicken)==**
 
@@ -479,15 +480,16 @@
 
 **Global city (Sassen)**
 
+- A major city that is globally connected and has a global influence, especially on trade
 - 
 
 **Global-city region (Sassen)**
 
-- 
+- The suburban/rural regions that support and supply a global city
 
 **Financial centers (Wójcik et al.)**
 
-- 
+- Wealthy countries/areas where global finance is largely controlled (US, UK, etc)
 
 **==🔴Planetary urbanization (Brenner & Schmid)==**
 
@@ -495,7 +497,8 @@
 
 **Global Financial Crisis (Tooze)**
 
-- 
+- Which one?
+- A loss of asset value that has a major global influence (COVID crisis, 2008 crisis, Great Depression)
 
 **==🔴Transatlantic financial system (Tooze)==**
 
