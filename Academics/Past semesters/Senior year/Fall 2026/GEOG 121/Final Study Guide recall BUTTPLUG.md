@@ -559,31 +559,37 @@
 **Infrastructure**
 
 - I know there’s some bullshit fucking definition for this 
-- Organized network that supports things
+- Physical layer of a manmade network (like undersea cables, etc)
 
 **==🔴Media infrastructure==**
 
-- 
+- Infrastructure that supports media communication (streaming, phone calls, etc)
+- Extremely important to modern society
 
 **Path dependence/lock-in**
 
-- 
+- Practice of placing new network structures over pre-existing network structures
 
 **Undersea network (Starosielski)**
 
-- 
+- Network of fiberoptic cables that lie on the ocean floor
+- The cables facilitate all international communication and internet access
+- If the cables went down, we would be unable to reach websites based in other countries
 
 **Cable landing (Starosielski)**
 
-- 
+- Place where the cables make landfall, connecting to their onshore links
+- Often located in remote areas to avoid potential threats
 
 **Network topology/topography (Starosielski)**
 
-- 
+- Topology is the logistical pattern of the network, while topography is the physical structures along the pattern
+- Topography is closer to infrastructure
 
 **Colonial telegraph routes**
 
-- 
+- Traditional telegraph routes around the globe, serving wealthy European and American customers
+- Undersea cable networks have been overlaid atop 
 
 **Global internet access**
 
@@ -670,14 +676,16 @@
 
 - Traditionally referred to as global warming, now the 
 
-**==🔴Mercury bioaccumulation (Day)==**
+**Mercury bioaccumulation (Day)**
 
 - Accumulation of mercury in the environment due to the burning of fossil fuels
 
 **Pilot whale hunt (Day)**
 
-- 
+- Despite its importance as a traditional practice, pilot whale hunting has become controversial in the Faroe Islands, due to the harmful levels of mercury now found in whale meat
+- Documentary covers the tensions between pro-whalers and anti-whalers, highlighting a young traditional fisherman and an older progressive doctor
 
 **==🔴Transboundary pollution==**
 
-- 
+- Pollution that occurs across boundaries (come on man), often produced in one area and causing harm to another 
+- One well-known example is Chernobyl
