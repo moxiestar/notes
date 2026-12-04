@@ -420,7 +420,7 @@
 
 **==🔴Crude capitalism (Hanieh)==**
 
-- 
+- Idea that oil provides the foundation for Western capitalism 
 
 **Energy transition (Hanieh)**
 
@@ -432,7 +432,7 @@
 
 **Synthetic world (Hanieh)**
 
-- 
+- Prevalence of synthetic or plastic-based goods in society
 
 **Plastics**
 
