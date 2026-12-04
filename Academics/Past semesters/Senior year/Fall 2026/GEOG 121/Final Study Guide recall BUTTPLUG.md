@@ -429,7 +429,8 @@
 
 **==🔴Petrochemicals (Hanieh)==**
 
-- Basic chemicals derived from oil used to produce more complex goods… see below??
+- Intermediary chemicals derived from oil used to produce more complex goods
+- Slightly more refined that petrochemical feedstocks
 
 **==🔴Synthetic world (Hanieh)==**
 
@@ -441,7 +442,7 @@
 
 **==🔴Resource nationalism (Seth)==**
 
-- 
+- Tendency for countries to be greedy and nationalistic and spiritually Israeli about their natural resources
 
 **==🔴Heavy crude (Seth)==**
 
