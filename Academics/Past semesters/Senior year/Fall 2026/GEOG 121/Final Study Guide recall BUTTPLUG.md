@@ -480,12 +480,13 @@
 
 **Global city (Sassen)**
 
-- A major city that is globally connected and has a global influence, especially on trade
-- 
+- A major city that is globally connected and has a global influence, especially on trade (NYC, London, etc)
+- According to Sassen, companies rely on global cities, often headquartering there, while global cities outsource production to cheaper places
 
 **Global-city region (Sassen)**
 
 - The suburban/rural regions that support and supply a global city
+- Sometimes referred to as the “hinterland”, the area behind the “foreland”
 
 **Financial centers (Wójcik et al.)**
 
