@@ -459,11 +459,13 @@
 
 - Corporations with ties and influence across the world, focusing on anything from fashion to technology to intelligence
 - TNCs are now the major movers of global power, accounting for much of the world’s financial activity
-- 
 - Note that the current model for global corporations grew out of the Dutch East India Company, which spread European influence across the world, often using military power to enforce law
 
 **Foreign direct investment (FDI) (Dicken)**
 
+- TNCs can be created via foreign direct investment, a special kind of investment that I assume is foreign and direct
+- Greenfield investment: creating completely new firms
+- Mergers and acquisitions: combining operations with a pre-existing firm
 - 
 
 **==🔴Geographical embeddedness (Dicken)==**
