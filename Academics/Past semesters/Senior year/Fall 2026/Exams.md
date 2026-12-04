@@ -121,7 +121,7 @@ pinned: true
 
 **Result:** 92.5
 
-### ==🔵Final | December 4==
+### Final | December 4
 
 **Format:** Multiple choice, short answer, and one essay (choice between globalization and pilot whales)
 
