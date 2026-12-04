@@ -683,8 +683,8 @@
 
 **==🔴Computing divide (Satariano et al.)==**
 
-- Gap between countries that use AI the most and those that suffer from its effects the most
-- Israel and America are primary users of AI 
+- Gap between areas that use AI the most and those that suffer from its effects the most
+- Wealthier countries have the ability to support AI infrastructure and push for its advancement (via GPUs, major companies, and data centers), while poorer countries, especially those in the Global South, do not 
 
 **Anthropocene (Chakrabarty)**
 
