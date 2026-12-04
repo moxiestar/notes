@@ -349,7 +349,7 @@
 - Point where the flow of information, goods, or people is blocked
 - Often used in the context of shipping
 
-**==🔴Maritime chokepoints (Milne et al.)==**
+**Maritime chokepoints (Milne et al.)**
 
 - Points in maritime routes where shipping is slowed or blocked
 
@@ -384,7 +384,7 @@
   - Duh, why is this in the fucking study guide
 - Many of the world’s reserves are found in Venezeula, causing some obvious geopolitical tensions
 
-**==🔴Fracking==**
+**Fracking**
 
 - Method of extracting oil from rocky land that involves creating small explosions to bring the oil to the surface… I think
 - Controversial due to environmental pollution and potential seismic harm (no duh)
@@ -440,7 +440,7 @@
 
 - Stuff made from plastic
 
-**==🔴Resource nationalism (Seth)==**
+**Resource nationalism (Seth)**
 
 - Tendency for countries to be greedy and nationalistic and spiritually Israeli about their natural resources
 
@@ -492,7 +492,7 @@
 
 - Wealthy countries/areas where global finance is largely controlled (US, UK, etc)
 
-**==🔴Planetary urbanization (Brenner & Schmid)==**
+**Planetary urbanization (Brenner & Schmid)**
 
 - What it sounds like
 
@@ -501,7 +501,7 @@
 - Which one?
 - A loss of asset value that has a major global influence (COVID crisis, 2008 crisis, Great Depression)
 
-**==🔴Transatlantic financial system (Tooze)==**
+**Transatlantic financial system (Tooze)**
 
 - Financial framework in which the US dollar dominates
 
@@ -531,14 +531,15 @@
   - **Swaps:** method of lessening risk
   - **Options:** gives owner the option, but not the obligation, to do something
 
-**==🔴Floating exchange rates (Sparke)==**
+**Floating exchange rates (Sparke)**
 
 - A floating currency depends on supply and demand, not the actual amount of physical money that the provider has
 - Think of the Nixon Shock, a tariff law that made the US dollar float
 
 **Forex market and dollar dominance (Wójcik et al.)**
 
-- The foreign exchange is centered in wealthy places, like the US, UK, and Asia
+- The foreign exchange is a private market where people buy and sell currencies in spot (immediate) transactions and derivatives
+  - Centered in wealthy places, like the US, UK, and Asia
 - However, throughout, the US dollar is the main global currency
 - When the US dollar separated from the gold standard, it kickstarted a chain reaction among other major currencies
 - The daily currency exchange rate is now extremely high
@@ -554,14 +555,17 @@
 
 **==🔴Eurozone core vs. periphery (Wójcik et al.)==**
 
-- 
+- Eurozone is the union of countries that use the euro
+- Though its formation promised stability and lower interest rates in poorer European countries, it became a major driver of debt
+- In the 2010s, poorer countries’ economies collapsed, requiring intervention from international backers 
+  - The collapse mainly occurred due to the countries importing more than they were exporting 
 
 **Infrastructure**
 
 - I know there’s some bullshit fucking definition for this 
 - Physical layer of a manmade network (like undersea cables, etc)
 
-**==🔴Media infrastructure==**
+**Media infrastructure**
 
 - Infrastructure that supports media communication (streaming, phone calls, etc)
 - Extremely important to modern society
@@ -671,7 +675,7 @@
 
 **==🔴Water stress (Stylianou et al.)==**
 
-- 
+- Condition where the demand for freshwater exceeds the local supply
 
 **GPUs (Satariano et al.)**
 
@@ -679,9 +683,10 @@
 
 **==🔴Computing divide (Satariano et al.)==**
 
-- 
+- Gap between countries that use AI the most and those that suffer from its effects the most
+- Israel and America are primary users of AI 
 
-**==🔴Anthropocene (Chakrabarty)==**
+**Anthropocene (Chakrabarty)**
 
 - New “age of man” proposed as an official historical era
 - Defined by humanity’s overarching control and influence on the globe, especially environmentally
@@ -699,7 +704,7 @@
 - Despite its importance as a traditional practice, pilot whale hunting has become controversial in the Faroe Islands, due to the harmful levels of mercury now found in whale meat
 - Documentary covers the tensions between pro-whalers and anti-whalers, highlighting a young traditional fisherman and an older progressive doctor
 
-**==🔴Transboundary pollution==**
+**Transboundary pollution**
 
 - Pollution that occurs across boundaries (come on man), often produced in one area and causing harm to another 
 - One well-known example is Chernobyl
