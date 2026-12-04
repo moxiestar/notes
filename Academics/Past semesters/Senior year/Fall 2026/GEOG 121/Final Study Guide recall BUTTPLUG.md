@@ -511,11 +511,12 @@
 
 **Bretton Woods (Sparke)**
 
-- FLOAT MEANS DETERMINED BY SUPPPLY AND DEMEAD REMEMBER THIS
+- Bretton Woods Conference had a lasting impact on debt and lending
+- Not sure where to put this but remember that the Nixon Shock made the dollar float, meaning that it relied on supply and demand
 
 **Structural adjustment (Sparke)**
 
-- 
+- Structural adjustment programs were introduced in Third World countries after a stock market crash in the 1980s, aiming to reduce social services, reduce tariffs, and increase overall debt levels 
 
 **==🔴Microfinance (Sparke)==**
 
@@ -523,15 +524,21 @@
 
 **==🔴Derivatives (Sparke)==**
 
-- 
+- Derivatives allow investors to hedge and speculate
+- Involves futures, swaps, and options
+  - Futures: 
+  - Swaps: method of lessening risk
+  - Options: gives owner the option, but not the obligation, to do something
 
 **==🔴Floating exchange rates (Sparke)==**
 
-- 
+- A floating currency depends on supply and demand, not the actual amount of money that the provider has
 
 **Forex market and dollar dominance (Wójcik et al.)**
 
-- 
+- The foreign exchange is centered in wealthy places, like the US, UK, and Asia
+- However, throughout, the US dollar is the main global currency
+- When the US dollar separated from the gold standard, it kickstarted a chain reaction among other major currencies
 
 **Credit creation by banks (Wójcik et al.)**
 
