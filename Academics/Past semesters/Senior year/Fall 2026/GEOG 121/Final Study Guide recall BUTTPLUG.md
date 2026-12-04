@@ -415,7 +415,7 @@
 
 **DeBUTTPLUGcarbonization**
 
-- 
+- Effort to reduce use of fossil fuels and pivot to 
 
 **==🔴Crude capitalism (Hanieh)==**
 
