@@ -429,7 +429,7 @@
 
 **==🔴Petrochemicals (Hanieh)==**
 
-- Petrochemical feedstocks are elements that make up oil
+- Petrochemical feedstocks are the raw chemicals derived from oils and natural gasses, used to make finished petroleum-based goods like cosmetics, plastic bags, etc
 
 **==🔴Synthetic world (Hanieh)==**
 
