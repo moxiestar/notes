@@ -444,9 +444,11 @@
 
 - Tendency for countries to be greedy and nationalistic and spiritually Israeli about their natural resources
 
-**==🔴Heavy crude (Seth)==**
+**==🔴Heavy crude oil (Seth)==**
 
-- 
+- It didn’t say oil in the study guide but I’m assuming he meant heavy crude oil and not heavy crude like the dad from the hit Pixar movie about cavemen
+- Highly viscous form of oil that does not flow without further refinement 
+- I’m sure there are implications of this
 
 **==🔴Petrochemical feedstock (Aluckal et al.)==**
 
@@ -455,7 +457,7 @@
 
 **Transnational corporation (TNC) (Dicken)**
 
-- Corporation with ties and influence across the world
+- Corporations with ties and influence across the world, focusing on anything from fashion to technology to intelligence
 
 **Foreign direct investment (FDI) (Dicken)**
 
