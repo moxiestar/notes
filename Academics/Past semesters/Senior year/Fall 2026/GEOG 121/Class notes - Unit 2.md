@@ -176,7 +176,7 @@
 - **Global cities:** major nodes in the organization of the global economy
   - Hubs for trade, business, culture, and finance
   - Command and control global function, and maintain an association with politics
-- 7 Hypotheses of Global Cities (Sassen)
+- **7 Hypotheses of Global Cities (Sassen)**
   1. Globalization expands central functions
   2. Headquarters buy complex functions from specialized firms
   3. Specialized firms cluster in cities
