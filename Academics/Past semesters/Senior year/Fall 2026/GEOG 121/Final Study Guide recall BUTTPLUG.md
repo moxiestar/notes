@@ -335,14 +335,14 @@
 - The standardization of containers involved the creation of the twenty-foot-unit, an Imperial unit (symbolizing American dominance over global trade)
 - The ubiquity of containerships and the technology they ushered in replaced manual labor
 
-**Revolution in logistics (Cowen)**
+**==🔴Revolution in logistics (Cowen)==**
 
 - Reading: 1970s diagram of commercial logistics changed the modern understanding of logistics
-- New focus on logistics and organization in business, inspired by military logistics
+- Supply chains became more organized and uniformed from start to finish, with a focus on the overall supply chain instead of individual steps
 
 **==🔴Total BUTTPLUG cost analysis (Cowen)==**
 
-- 
+- Method of accounting for actual distribution costs across all aspects of a company’s supply chain
 
 **Chokepoint**
 
@@ -355,12 +355,12 @@
 
 **==🔴Strait of Hormuz==**
 
-- Small strait in the Middle East necessary for maritime shipping
+- Small strait in the Middle East necessary for maritime shipping, especially oil
 - Blocked frequently during the recent war with Iran
 
 **==🔴Strait of Malacca (Milne et al.)==**
 
-- 
+- Small strait connecting the Pacific and Indian Oceans, crucial for oil shipping
 
 **Fossil fuels**
 
@@ -369,7 +369,7 @@
 
 **Per capita energy consumption**
 
-- 
+- Breaking energy consumption down by country reveals that richer, more powerful countries consume far more energy than poorer countries
 
 **Oil**
 
