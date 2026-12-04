@@ -430,14 +430,15 @@
 **==🔴Petrochemicals (Hanieh)==**
 
 - Petrochemical feedstocks are the raw chemicals derived from oils and natural gasses, used to make finished petroleum-based goods like cosmetics, plastic bags, etc
+- **Main feedstocks:** naphtha, methane, ethane, propane, butane
 
 **==🔴Synthetic world (Hanieh)==**
 
-- Prevalence of synthetic or plastic-based goods in society
+- Commercial sucess linked to synthetic goods concurrent with the oil boom of the mid twentieth century
 
 **Plastics**
 
-- 
+- Stuff made from plastic Do not fucking piss me off right now I have a Toyota Corolla and $6000 and nothing to lose
 
 **==🔴Resource nationalism (Seth)==**
 
