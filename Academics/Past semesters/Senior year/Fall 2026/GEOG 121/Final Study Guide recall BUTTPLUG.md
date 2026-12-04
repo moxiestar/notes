@@ -330,6 +330,7 @@
   - 90% of goods are moved via maritime travel 
   - The spread of containers and container shipping began in the 1950s
   - Now, shipping companies use flags of convenience to base their ships in less restricted areas, stricting labor laws and regulations 
+  - China is a hub for containerships, with some of the largest ports in the world
 - Containerships have grown exponentially in size since containers became the standard for maritime shipping
 - The standardization of containers involved the creation of the twenty-foot-unit, an Imperial unit (symbolizing American dominance over global trade)
 - The ubiquity of containerships and the technology they ushered in replaced manual labor
@@ -349,20 +350,21 @@
 
 **==🔴Maritime chokepoints (Milne et al.)==**
 
-- Points in shipping routes 
+- Points in maritime routes where shipping is slowed or blocked
 
 **==🔴Strait of Hormuz==**
 
 - Small strait in the Middle East necessary for maritime shipping
-- Blocked 
+- Blocked frequently during the recent war with Iran
 
 **==🔴Strait of Malacca (Milne et al.)==**
 
-- I remember this but not really
+- 
 
 **Fossil fuels**
 
-- 
+- Fuels, like oil, derived from natural resources that are generally detrimental to the environment
+- Most of our energy relies on fossil fuels, despite efforts to pivot to more renewable energy sources
 
 **Per capita energy consumption**
 
