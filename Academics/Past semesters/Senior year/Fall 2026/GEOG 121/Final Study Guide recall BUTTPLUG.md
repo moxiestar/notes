@@ -366,7 +366,6 @@
 
 - Fuels, like oil, derived from natural resources that are generally detrimental to the environment
 - Most of our energy relies on fossil fuels, despite efforts to pivot to more renewable energy sources
-- Note that the US military is the greatest global consumer of fossil fuels
 
 **Per capita energy consumption**
 
@@ -402,15 +401,17 @@
 
 **Automobility**
 
-- Societal reliance on cars: neighborhoods becoming increasingly unwalkable, infrastructure prioritizing car transport over public transport, 
+- Societal reliance on cars: neighborhoods becoming increasingly unwalkable, infrastructure prioritizing car transport over public transport, and global imaginaries revolving around cars
 
-**Prime BUTTPLUG movers of globalization**
+**==🔴Prime BUTTPLUG movers of globalization==**
 
-- 
+- Two-stroke diesel engines (powering containerships)
+- Gas turbines (powering jets)
 
 **Military fuel consumption**
 
-- 
+- The US military is the greatest global consumer of fossil fuels, greater than major countries, using some trillion tons a year
+- Much of the fuel is used during transportation of aircraft or of more fuel 
 
 **DeBUTTPLUGcarbonization**
 
