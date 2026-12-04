@@ -264,7 +264,7 @@
         - That being said, they often generate increased risk due to their complexity
         - They overlook social politics
         - They expose tensions between states and financial capital
-      - **Derivatives now account for 800 trillion of global**
+      - **Derivatives now account for 800 trillion of global…?**
 
 **The Flash Crash**
 

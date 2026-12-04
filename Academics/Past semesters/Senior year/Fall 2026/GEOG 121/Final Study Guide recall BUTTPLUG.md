@@ -494,7 +494,7 @@
 
 **==🔴Planetary urbanization (Brenner & Schmid)==**
 
-- 
+- What it sounds like
 
 **Global Financial Crisis (Tooze)**
 
@@ -503,16 +503,16 @@
 
 **==🔴Transatlantic financial system (Tooze)==**
 
-- 
+- Financial framework in which the US dollar dominates
 
 **==🔴Swap lines/lender of last resort (Tooze)==**
 
-- 
+- Central bank swap lines serve as lenders of last resort to failing foreign banks
 
 **Bretton Woods (Sparke)**
 
-- Bretton Woods Conference had a lasting impact on debt and lending
-- Not sure where to put this but remember that the Nixon Shock made the dollar float, meaning that it relied on supply and demand
+- Bretton Woods Conference had a lasting impact on debt and lending, but also made the US dollar the ubiquitous global currency, causing debt among other countries
+- The US dollar became a “fiat” currency, backed by government decree
 
 **Structural adjustment (Sparke)**
 
@@ -520,33 +520,37 @@
 
 **==🔴Microfinance (Sparke)==**
 
-- 
+- Small loans given to small businesses who lack access to traditional funding
 
 **==🔴Derivatives (Sparke)==**
 
 - Derivatives allow investors to hedge and speculate
+- Inherently risky and often overlooks the context surrounding money
 - Involves futures, swaps, and options
-  - Futures: 
-  - Swaps: method of lessening risk
-  - Options: gives owner the option, but not the obligation, to do something
+  - **Futures:** indicates that one party will deliver the product at a future date
+  - **Swaps:** method of lessening risk
+  - **Options:** gives owner the option, but not the obligation, to do something
 
 **==🔴Floating exchange rates (Sparke)==**
 
-- A floating currency depends on supply and demand, not the actual amount of money that the provider has
+- A floating currency depends on supply and demand, not the actual amount of physical money that the provider has
+- Think of the Nixon Shock, a tariff law that made the US dollar float
 
 **Forex market and dollar dominance (Wójcik et al.)**
 
 - The foreign exchange is centered in wealthy places, like the US, UK, and Asia
 - However, throughout, the US dollar is the main global currency
 - When the US dollar separated from the gold standard, it kickstarted a chain reaction among other major currencies
+- The daily currency exchange rate is now extremely high
 
 **Credit creation by banks (Wójcik et al.)**
 
-- 
+- When lending credit, banks are inventing money, drawing on internal reserves and relying on trust to fulfill the recipient’s requests
 
 **Banking, currency, and debt crises (Wójcik et al.)**
 
-- 
+- Financial crises occur when an asset loses its value, destabilizing businesses and individual lenders, and generally increasing overall amounts of debt
+- Not necessarily an economic crisis, but some are
 
 **==🔴Eurozone core vs. periphery (Wójcik et al.)==**
 
@@ -554,7 +558,8 @@
 
 **Infrastructure**
 
-- 
+- I know there’s some bullshit fucking definition for this 
+- Organized network that supports things
 
 **==🔴Media infrastructure==**
 
@@ -658,15 +663,16 @@
 
 **==🔴Anthropocene (Chakrabarty)==**
 
-- 
+- New “age of man” proposed as an official historical era
+- Defined by humanity’s overarching control and influence on the globe, especially environmentally
 
 **Climate change**
 
-- 
+- Traditionally referred to as global warming, now the 
 
 **==🔴Mercury bioaccumulation (Day)==**
 
-- 
+- Accumulation of mercury in the environment due to the burning of fossil fuels
 
 **Pilot whale hunt (Day)**
 
