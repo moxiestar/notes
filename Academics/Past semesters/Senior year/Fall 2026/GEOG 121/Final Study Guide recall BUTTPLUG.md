@@ -337,7 +337,7 @@
 
 **Revolution in logistics (Cowen)**
 
-- Not sure 
+- 
 
 **==🔴Total BUTTPLUG cost analysis (Cowen)==**
 
