@@ -168,7 +168,7 @@
   - UAP (Unidentified Aerial Phenomena) is an alternate term for UFOs
 - **UFOs are often identifiable as planets, stars, airplanes, balloons, clouds, etc**
   - **Bokeh:** phenomenon where out-of-focus objects take on the shape of the camera aperture
-  - **Diffraction rings:** phenomenon where out-of-focus objects seem to have concentric circles)
+  - **Diffraction rings:** phenomenon where out-of-focus objects seem to have concentric circles
   - **Ball lightning:** phenomenon where balls of light appear and travel through space
     - Extremely rare (5% of the population has observed it) but legitimate scienfitic phenomenon
   - **Image compression:** compression of image files to shrink the file size, which sometimes causes pixelated “auras”
@@ -215,7 +215,7 @@
 
 - So far there have been five mass-extinction events in Earth’s history
 - Four occurred due to climate change, and one due to asteroid impact
-- Some people speculate that a supernova could cause a mass extinction 
+- Some people speculate that a supernova could cause a mass extinction
 
 **Asteroid impacts**
 
@@ -223,7 +223,7 @@
 - **The extinction of the dinosaurs occurred due to an asteroid impact**
   - Energy of the impact was equivalent to 1 million of the largest nuclear bombs
     - “If that sounds bad, it is!”
-  - Wildfires, sulfur dispersion, and material expulsion occurred 
+  - Wildfires, sulfur dispersion, and material expulsion occurred
 - How likely is it that a major asteroid impact will occur again?
 
 **Great Dying**
@@ -236,6 +236,6 @@
 
 **The Sun’s lifetime**
 
-- The sun only has so much time until it becomes a red giant 
+- The sun only has so much time until it becomes a red giant
 - We have roughly 1 billion years left until Earth leaves the Sun’s habitable zone and becomes too hot to support life
 - Uh oh…

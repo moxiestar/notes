@@ -97,9 +97,10 @@ pinned: true
   - Biosignatures
   - Technosignatures
 - **Module 4**
-  - Seuss Effect (and isotopes)
-  - Time dilation (and how time passes on spaceships)
-  - Alien artifacts (oumuamua, pareidolia, ventifacts, lunar riles, UFO sightings)
+  - ~~Seuss Effect (and isotopes)~~
+  - ~~Time dilation (and how time passes on spaceships)~~
+  - ~~Alien artifacts (oumuamua, pareidolia, ventifacts, lunar riles, UFO sightings)~~
+  - ~~Extinctions~~
 
 **Result:** ?
 
