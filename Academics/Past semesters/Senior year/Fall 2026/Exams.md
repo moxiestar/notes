@@ -78,7 +78,7 @@ pinned: true
   - ~~Planetary surfaces~~
 - **Module 2**
   - ~~Spectra (with diagrams)~~
-  - Light/color spectrum (with wavelength values)
+  - ~~Light/color spectrum (with wavelength values)~~
   - ~~Absorption vs emission for electrons~~
   - ==🔴Blackbody diagrams and spectral curves==
   - Luminosity equation for blackbodies
