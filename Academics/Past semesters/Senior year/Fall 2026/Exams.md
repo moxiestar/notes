@@ -83,8 +83,8 @@ pinned: true
   - ~~==🔴Blackbody diagrams and spectral curves==~~
   - ~~Luminosity equation for blackbodies~~
   - ~~Temperature equation for blackbodies~~
-  - HR diagrams
-  - Star lifetime & growth trajectory
+  - ~~HR diagrams~~
+  - ~~Star lifetime & growth trajectory~~
   - Light absorption/emission in the atmosphere
 - **Module 3**
   - Doppler shifting (and rules)
