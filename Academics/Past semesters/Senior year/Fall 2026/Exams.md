@@ -76,7 +76,6 @@ pinned: true
   - ~~Natural selection~~
   - ~~Extremophiles~~
   - ~~Planetary surfaces~~
-  - Kepler’s Laws
 - **Module 2**
   - Spectra (with diagrams)
   - Light spectrum (with wavelength values)
