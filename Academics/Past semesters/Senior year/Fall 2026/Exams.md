@@ -80,9 +80,9 @@ pinned: true
   - ~~Spectra (with diagrams)~~
   - ~~Light/color spectrum (with wavelength values)~~
   - ~~Absorption vs emission for electrons~~
-  - ==🔴Blackbody diagrams and spectral curves==
-  - Luminosity equation for blackbodies
-  - Temperature equation for blackbodies
+  - ~~==🔴Blackbody diagrams and spectral curves==~~
+  - ~~Luminosity equation for blackbodies~~
+  - ~~Temperature equation for blackbodies~~
   - HR diagrams
   - Star lifetime & growth trajectory
   - Light absorption/emission in the atmosphere
