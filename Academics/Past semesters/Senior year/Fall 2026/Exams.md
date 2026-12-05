@@ -71,11 +71,11 @@ pinned: true
 **Key topics**
 
 - **Module 1**
-  - Timeline of life appearing on Earth
-  - Drake equation
-  - Natural selection
-  - Extremophiles
-  - Planetary surfaces
+  - ~~Timeline of life appearing on Earth~~
+  - ~~Drake equation~~
+  - ~~Natural selection~~
+  - ~~Extremophiles~~
+  - ~~Planetary surfaces~~
   - Kepler’s Laws
 - **Module 2**
   - Spectra (with diagrams)
