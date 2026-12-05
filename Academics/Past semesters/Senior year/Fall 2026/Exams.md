@@ -77,9 +77,9 @@ pinned: true
   - ~~Extremophiles~~
   - ~~Planetary surfaces~~
 - **Module 2**
-  - Spectra (with diagrams)
-  - Light spectrum (with wavelength values)
-  - Absorption vs emission for electrons
+  - ~~Spectra (with diagrams)~~
+  - Light/color spectrum (with wavelength values)
+  - ~~Absorption vs emission for electrons~~
   - ==🔴Blackbody diagrams and spectral curves==
   - Luminosity equation for blackbodies
   - Temperature equation for blackbodies
