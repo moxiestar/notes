@@ -192,7 +192,7 @@ $L$: average lifetime of a communicating civilization
   - Destroyed by erosion, volcanism, and tectonics
   - Older planets and smaller planets (due to their thicker lithospheres) should have more cratered surfaces
 - **Erosion**
-  - The wearing down or building up of geologic features by natural environmental processes (wind, ice, water)
+  - The wearing down or building up of geological features by natural environmental processes (wind, ice, water)
   - Requires fluid that flows on the surface and a substantial atmosphere
   - Since bigger planets have thicker atmospheres, they typically experience more erosion
     - PROPORTIONAL RELATIONSHIP WITH MASS
