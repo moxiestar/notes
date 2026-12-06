@@ -55,17 +55,16 @@ pinned: true
 
 - [x] **Review old exams**
 - [x] **Go through LT checks and add material to notes**
-- [x] **Flashcards (key terms/pain points for all modules)**
+- [x] **Create flashcards (key terms/pain points for all modules)**
   - [ ] Remember to create flashcards matching concepts to formulas
-  - [ ] Create flashcard for spectral types, with images
-- [ ] **Practice exams (midterms + final)**
-- [ ] **Claude review (include class slides, notes, practice exam)**
+- [ ] **Complete practice final**
+- [ ] **Complete Claude review (include class slides, notes, practice exam)**
 
 **Pain points**
 
 - Star size/temperature (exam 2, question 1)
 - Atmospheric absorption/direction (exam 2, questions 23 and 30)
-- Radial velocity orbit diagrams (exam 3, question 27)
+- **Radial velocity orbit diagrams (exam 3, question 27)**
 - Star lifetimes (exam 3, questions 36 and 37)
 
 **Key topics**
