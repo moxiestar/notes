@@ -57,7 +57,8 @@ pinned: true
 - [x] **Go through LT checks and add material to notes**
 - [x] **Create flashcards (key terms/pain points for all modules)**
 - [ ] **Complete practice final**
-- [ ] **Complete Claude practice final**
+  - [ ] **Review missed questions/pain points**
+- [ ] Review flashcards again
 
 **Pain points**
 
