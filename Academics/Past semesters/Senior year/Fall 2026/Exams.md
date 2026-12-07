@@ -56,9 +56,8 @@ pinned: true
 - [x] **Review old exams**
 - [x] **Go through LT checks and add material to notes**
 - [x] **Create flashcards (key terms/pain points for all modules)**
-  - [ ] Remember to create flashcards matching concepts to formulas
 - [ ] **Complete practice final**
-- [ ] **Complete Claude review (include class slides, notes, practice exam)**
+- [ ] **Complete Claude practice final**
 
 **Pain points**
 
