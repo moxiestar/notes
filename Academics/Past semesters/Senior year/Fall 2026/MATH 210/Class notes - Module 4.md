@@ -73,3 +73,11 @@
 ## **Chapter 9.7**
 
 **Neural networks**
+
+- A neural network takes an input and produces an output between 0 and 1 that represents a level of certainty 
+- Each node is connected to each node in the following layer
+- Perceptron
+  - Simplest type of node
+  - Takes several binary inputs and creates a binary output
+  - The perceptron will fire if its weight is greater than the negative bias
+    - Weights are calculated 
