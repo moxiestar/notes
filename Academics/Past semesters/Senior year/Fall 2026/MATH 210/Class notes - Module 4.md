@@ -89,7 +89,6 @@
   - Some neural networks use RELU functions instead of sigmoidal functions
     - RELU functions are easier to compute, but not differentiable everywhere
   - This is because of the reason
-- Building a neural network
+- **Building a neural network**
   - Decide on the network’s architecture
   - Find the right weights and biases (use gradient descent)
-  - 
