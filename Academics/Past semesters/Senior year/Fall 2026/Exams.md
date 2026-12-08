@@ -58,7 +58,8 @@ pinned: true
 - [x] **Create flashcards (key terms/pain points for all modules)**
 - [x] **Complete practice final**
 - [x] **Review missed questions/pain points**
-- [ ] Review flashcards again
+- [ ] **Take AI practice final**
+- [ ] **Retake practice final**
 
 **Pain points**
 
@@ -131,7 +132,7 @@ pinned: true
 - [x] Claude review (notes, interactive tests)
 - [x] Study guide (fill out in Octarine)
 
-**Result:** ?
+**Result:** 100.5
 
 # MATH 210
 
