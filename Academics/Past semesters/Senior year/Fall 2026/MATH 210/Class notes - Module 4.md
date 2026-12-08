@@ -16,4 +16,9 @@
 
 [[Screenshot 2026-12-07 at 10.08.23 PM.png]]
 
-## **Chapter …**
+## **Chapter 9.3**
+
+**Multi-variable functions and level curves**
+
+- **Level curves:** curves where f(x,y) is a constant
+- 

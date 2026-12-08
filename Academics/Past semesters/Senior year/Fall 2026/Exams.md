@@ -275,18 +275,8 @@ pinned: true
 
 **First phase of review**
 
-- [ ] **Watch pre-class videos**
-- [ ] **Compile full notes on Module 3 & 4**
+- [x] **Watch pre-class videos**
+- [x] **Compile full notes for Module 4**
 - [ ] **Identify pain points and supplement with videos**
-  - [ ] Review old exams
-- [ ] **Complete practice problems**
 - [ ] **Take practice final**
-- [ ] **Retake practice exams**
-
-**Second phase of review**
-
-- [ ] Take AI practice exam (generated based on pain points)
-
-**Third phase of review**
-
-- [ ] Create cheat sheet for Module 4
+- [ ] **Create cheat sheet for Module 4**
