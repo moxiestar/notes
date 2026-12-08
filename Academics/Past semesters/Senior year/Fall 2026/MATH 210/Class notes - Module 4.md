@@ -75,9 +75,21 @@
 **Neural networks**
 
 - A neural network takes an input and produces an output between 0 and 1 that represents a level of certainty 
-- Each node is connected to each node in the following layer
-- Perceptron
-  - Simplest type of node
+- Each neuron is connected to each neuron in the following layer
+- **Perceptron**
+  - Simplest type of neuron
   - Takes several binary inputs and creates a binary output
-  - The perceptron will fire if its weight is greater than the negative bias
-    - Weights are calculated 
+  - **The perceptron will fire if its weight is greater than the negative bias**
+    - Weights are assigned to each connection and biases are assigned to each perceptron
+- **Sigmoidal neuron**
+  - Based on the sigmoid function
+  - Takes any real number input and creates a binary output
+  - Provides an architecture where small changes in weights or biases only cause small changes in outputs
+- **RELU neurons**
+  - Some neural networks use RELU functions instead of sigmoidal functions
+    - RELU functions are easier to compute, but not differentiable everywhere
+  - This is because of the reason
+- Building a neural network
+  - Decide on the network’s architecture
+  - Find the right weights and biases (use gradient descent)
+  - 
