@@ -21,4 +21,15 @@
 **Multi-variable functions and level curves**
 
 - **Level curves:** curves where f(x,y) is a constant
+- **Matching equations with contour maps and surface graphs**
+
+  [[Screenshot 2026-12-08 at 2.14.17 AM.png]]
+
+## **Chapter 9.4**
+
+**Partial derivatives**
+
+- When you take a partial derivative, you keep one variable fixed and find the derivative wrt the other
+- For $f_y$, $x$ is fixed, and for $f_x$, $y$ is fixed
+- Geometrically, $f_y$ takes the slope of the tangent to the curve where $x$ is fixed
 - 
