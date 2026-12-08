@@ -277,5 +277,7 @@ pinned: true
 
 - [x] **Watch pre-class videos**
 - [x] **Compile full notes for Module 4**
-- [ ] **Take practice final**
+- [x] **Take practice final**
 - [x] **Create cheat sheet for Module 4**
+
+**Result:** ?
