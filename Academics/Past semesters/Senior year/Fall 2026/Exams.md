@@ -58,8 +58,7 @@ pinned: true
 - [x] **Create flashcards (key terms/pain points for all modules)**
 - [x] **Complete practice final**
 - [x] **Review missed questions/pain points**
-- [ ] **Take AI practice final**
-- [ ] **Retake practice final**
+- [x] **Retake practice final**
 
 **Pain points**
 
