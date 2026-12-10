@@ -15,8 +15,7 @@
 
 ## **Drawing**
 
-- [ ] Work on Terror/Endurance sketches (see folder in Procreate)
-- [ ] ==🔴Work on character sketches (see folder in Procreate)==
+- [ ] Work on FWWC sketches (see folder in Procreate)
 
 ## Completed
 
