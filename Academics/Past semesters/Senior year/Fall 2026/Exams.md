@@ -45,7 +45,7 @@ pinned: true
 
 **Result:** 77.5
 
-### ==🔵Final | December 8==
+### Final | December 8
 
 **Format:** 80 multiple choice questions
 
@@ -101,7 +101,7 @@ pinned: true
   - ~~Alien artifacts (oumuamua, pareidolia, ventifacts, lunar riles, UFO sightings)~~
   - ~~Extinctions~~
 
-**Result:** ?
+**Result:** 78
 
 # GEOG 121
 
@@ -264,7 +264,7 @@ pinned: true
 
 - [ ] ?
 
-### ==🔵Final | December 8==
+### Final | December 8
 
 **Format:** Short answer questions & multiple choice
 
@@ -279,4 +279,4 @@ pinned: true
 - [x] **Take practice final**
 - [x] **Create cheat sheet for Module 4**
 
-**Result:** ?
+**Result:** 78
