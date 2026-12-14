@@ -1,7 +1,7 @@
 ## **Presents**
 
 - [ ] Christmas for Mom (Longchamp & playlist)
-- [ ] Christmas for Dad (????)
+- [ ] Christmas for Dad (drawing of Scott)
 - [ ] Birthday for Stella (Lovebirds Lego set & drawing)
 
 ## **Art ideas**
