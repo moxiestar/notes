@@ -21,5 +21,4 @@
 ## **Other**
 
 - [ ] Play video games
-- [ ] Write graduation emails to teachers
 - [ ] Write thank you notes
