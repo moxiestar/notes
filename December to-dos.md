@@ -7,16 +7,16 @@
 ## **Art ideas**
 
 - [ ] **Sketch of Blake and Lawrence in full polar gear**
-- [ ] **Blake and Lawrence as the Waterhouse painting**
-- [ ] **Painting of Lawrence looking over his shoulder**
+- [ ] Blake and Lawrence as the Waterhouse painting (sketch done)
+- [ ] Painting of Lawrence looking over his shoulder (sketch done)
 - [x] Sketch of Blake and Lawrence kissing
 
 ## **Writing**
 
-- [ ] Figure out each cause of death for the crew
+- [x] Figure out the cause of death for each crew member
 - [ ] Continue working on opening
 
 ## **Other**
 
 - [ ] Work on edits (The Terror, The North Water)
-- [ ] Write thank you notes
+- [x] Write thank you notes
