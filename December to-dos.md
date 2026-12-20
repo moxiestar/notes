@@ -1,6 +1,6 @@
 ## **Presents**
 
-- [ ] Christmas for Mom (???? & playlist)
+- [ ] Christmas for Mom (puzzle, bookstore gift card, & playlist)
 - [ ] Christmas for Dad (drawing of Scott)
 - [ ] Birthday for Stella (Lovebirds Lego set & drawing)
 
