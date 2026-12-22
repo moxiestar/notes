@@ -1,5 +1,5 @@
 ***A bilateral SPCN is elicited by to-be-memorized visual stimuli displayed along the vertical midline*** 
-- Link: [[Chen 2022.pdf]]
+- Link: [[UNC/Past semesters/Sophomore year/Spring 2025/PSYC 395 (Hoplab)/Articles/Chen 2022.pdf]]
 - Background:
 	- N2pc definition: The N2pc is a negative ERP component that typically appears around 200-300ms after stimulation. It appears in the parietal and occipital areas of the brain, always contralateral to the visual stimulus. In electroencephalographic recordings, it is measured by the PO7 and PO8 electrodes. Stimuli in the lower visual field elicit a significantly stronger N2pc than stimuli in the upper visual field. The “source” of the N2pc is found in the extrastriate cortex. 
 	- SPCN definition: The sustained posterior contralateral negativity (SPCN) is a negative deflection observed, like the N2pc, in the parietal and occipital areas. Also like the N2pc, it is evoked in the hemisphere contralateral to the stimulus. The SPCN is commonly measured in research on visual working memory. It appears later and lasts longer than the N2pc, and, notably, its amplitude is positively correlated with the number of visual stimuli. The “source” of the SPCN is found in the parietal cortex. 
@@ -68,7 +68,7 @@
 -------------------------------------------------------------------
 
 ***The Focus of Attention in Visual Working Memory: Protection of Focused Representations and Its Individual Variation*** 
-- Link: [[Heuer 2016.pdf]]
+- Link: [[UNC/Past semesters/Sophomore year/Spring 2025/PSYC 395 (Hoplab)/Articles/Heuer 2016.pdf]]
 - Hypotheses: defocused items can become refocused and recalled if they become relevant again later
 - Methods:
 	- Participants: 
@@ -100,7 +100,7 @@
 -------------------------------------------------------------------
 
 ***Electrophysiological evidence for greater attention to threat when cognitive control resources are depleted***
-- Link: [[Holmes 2014.pdf]]
+- Link: [[UNC/Past semesters/Sophomore year/Spring 2025/PSYC 395 (Hoplab)/Articles/Holmes 2014.pdf]]
 - Hypotheses: greater WM load is correlated with increased lateral responses to threatening faces
 - Methods:
 	- Participants:
@@ -133,7 +133,7 @@
 -------------------------------------------------------------------
 
 ***Differential engagement of attention and visual working memory in the representation and evaluation of the number of relevant targets and their spatial relations: Evidence from the N2pc and SPCN***
-- Link: [[Maheux 2017.pdf]]
+- Link: [[UNC/Past semesters/Sophomore year/Spring 2025/PSYC 395 (Hoplab)/Articles/Maheux 2017.pdf]]
 - Hypotheses: WM and attention are more involved in more complex tasks
 - Methods:
 	- Participants:
@@ -168,7 +168,7 @@
 -------------------------------------------------------------------
 
 ***Attending to emotional expressions: no evidence for automatic capture in the dot-probe task***
-- Link: [[Puls 2018.pdf]]
+- Link: [[UNC/Past semesters/Sophomore year/Spring 2025/PSYC 395 (Hoplab)/Articles/Puls 2018.pdf]]
 - Hypotheses: emotions do not automatically capture attention
 - Methods:
 	- Participants:
@@ -191,10 +191,10 @@
 -------------------------------------------------------------------
 
 ***Effects of top-down and bottom-up attention on post-selection posterior contralateral negativity***
-- Link: [[Rashal 2023.pdf]]
+- Link: [[UNC/Past semesters/Sophomore year/Spring 2025/PSYC 395 (Hoplab)/Articles/Rashal 2023.pdf]]
 - Background:
 	- N2pc definition: The N2pc is a negative ERP component that typically appears around 200-300ms after stimulation. It appears in the parietal and occipital areas of the brain, always contralateral to the visual stimulus. In electroencephalographic recordings, it is measured by the PO7 and PO8 electrodes. Stimuli in the lower visual field elicit a significantly stronger N2pc than stimuli in the upper visual field
-	- SPCN definition: The sustained posterior contralateral negativity (SPCN) is a negative deflection observed in the parietal and occipital areas. It appears at around 400ms in the hemisphere contralateral to the stimulus. In EEG recordings, it is strongest around electrodes PO7 and PO8. The SPCN is commonly measured in research on visual working memory. Notably, its amplitude is positively correlated with the number of visual stimuli ([[Chen 2022.pdf]])
+	- SPCN definition: The sustained posterior contralateral negativity (SPCN) is a negative deflection observed in the parietal and occipital areas. It appears at around 400ms in the hemisphere contralateral to the stimulus. In EEG recordings, it is strongest around electrodes PO7 and PO8. The SPCN is commonly measured in research on visual working memory. Notably, its amplitude is positively correlated with the number of visual stimuli ([[UNC/Past semesters/Sophomore year/Spring 2025/PSYC 395 (Hoplab)/Articles/Chen 2022.pdf]])
 	- RLpcN definition: The response-locked posterior contralateral negativity (RLpcN) has been recently studied in relation to visual attention. It appears around -400ms, after the participant has seen the stimulus and as they prepare their response. RLpcN duration directly reflects response times, and often occurs concurrently with the SPCN
 	- Previous articles: Hopfinger, Holmes, Wojcik, Drisdelle & Jolicoeur (2019), Rashal (2022)
 		- **Rashal (2022):** 
@@ -206,7 +206,7 @@
 				- EEG analysis: 10-10 system, high pass of 0.1 Hz, ICA, semi-automatic
 			- Results:
 				- Experiment 1:
-					- Graphs: [[Rashal 2022.pdf]] - pages 7-9
+					- Graphs: [[UNC/Past semesters/Sophomore year/Spring 2025/PSYC 395 (Hoplab)/Articles/Rashal 2022.pdf]] - pages 7-9
 					- ANOVA confirmed their hypothesis that salient targets are more beneficial
 					- ANOVA confirmed their main hypothesis, that salient distractors have a greater effect
 					- Large N2pc after neutral cues + salient-target & no-distractor (significance for cues + lateral-target & no-distractor), but not after valid cues
@@ -214,7 +214,7 @@
 					- Significant Pd after neutral cues, but not valid. Smaller Pd following valid cues
 					- Cueing and N2pc - reflects switching attention. See notes below
 				- Experiment 2:
-					- Graphs: [[Rashal 2022.pdf]] - pages 12-14
+					- Graphs: [[UNC/Past semesters/Sophomore year/Spring 2025/PSYC 395 (Hoplab)/Articles/Rashal 2022.pdf]] - pages 12-14
 					- Large effect of cue on accuracy
 					- Hypothesis with salient distractors: significant effect of cue on accuracy + responses were seen to be slower and less accurate after salient distractors
 					- Higher accuracy with a neutral cue and a salient target, but no significant results for valid cues

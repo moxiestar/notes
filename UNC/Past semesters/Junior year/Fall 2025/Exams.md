@@ -10,7 +10,7 @@
 - Errors
 - Multiple testing
 
-**Review [[Academics/Past semesters/Junior year/Fall 2025/PSYC 534/Class notes|class notes]]**
+**Review [[UNC/Past semesters/Junior year/Fall 2025/PSYC 534/Class notes|class notes]]**
 **Review flashcards**
 
 
@@ -29,7 +29,7 @@
 - Open book
 	- All questions on material from midterms 1-3
 
-**Review [[Academics/Past semesters/Junior year/Fall 2025/STOR 120/Class notes|class notes]]**
+**Review [[UNC/Past semesters/Junior year/Fall 2025/STOR 120/Class notes|class notes]]**
 **Review flashcards**
 **Read textbook for Midterm 3 - end of course**
 **Rewrite functions from exam review**

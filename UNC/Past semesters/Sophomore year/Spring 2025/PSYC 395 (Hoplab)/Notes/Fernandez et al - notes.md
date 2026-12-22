@@ -1,4 +1,4 @@
-*Working memory capacity modulates expectancy-based strategic processing: Behavioral and electrophysiological evidence* ([[Fernandez.pdf]])
+*Working memory capacity modulates expectancy-based strategic processing: Behavioral and electrophysiological evidence* ([[UNC/Past semesters/Sophomore year/Spring 2025/PSYC 395 (Hoplab)/Docs/Fernandez.pdf]])
 - Hypotheses: identifying mismatched pairs of stimuli is affected by WMC and correlated with increased N2 activity
 - Methods: 
 	- 74 participants

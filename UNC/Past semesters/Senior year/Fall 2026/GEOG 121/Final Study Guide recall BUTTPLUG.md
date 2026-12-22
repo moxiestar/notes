@@ -1,6 +1,6 @@
 # Final Exam Study Guide | Recall
 
-## Unit 1 ([[Academics/Past semesters/Senior year/Fall 2026/GEOG 121/Class notes - Unit 1]] | [[Academics/Past semesters/Senior year/Fall 2026/GEOG 121/Midterm Study Guide recall]])
+## Unit 1 ([[UNC/Past semesters/Senior year/Fall 2026/GEOG 121/Class notes - Unit 1]] | [[UNC/Past semesters/Senior year/Fall 2026/GEOG 121/Midterm Study Guide recall]])
 
 **Globalization**
 
@@ -313,7 +313,7 @@
 
 ---
 
-## Unit 2 ([[Academics/Past semesters/Senior year/Fall 2026/GEOG 121/Class notes - Unit 2]]) 
+## Unit 2 ([[UNC/Past semesters/Senior year/Fall 2026/GEOG 121/Class notes - Unit 2]]) 
 
 **Logistics**
 

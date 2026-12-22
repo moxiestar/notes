@@ -1,6 +1,6 @@
 ***School overview:***
-Research Assistant in Joseph Hopfinger’s cognitive psychology lab - [[Academics/Research/Hoplab/Lab work log|Lab work log]]
-Research Assistant in Daniel Christoffel’s behavioral neuroscience lab - [[Academics/Research/DC lab/Lab work log|Lab work log]]
+Research Assistant in Joseph Hopfinger’s cognitive psychology lab - [[UNC/Research/Hoplab/Lab work log|Lab work log]]
+Research Assistant in Daniel Christoffel’s behavioral neuroscience lab - [[UNC/Research/DC lab/Lab work log|Lab work log]]
 Undergraduate Learning Assistant for NSCI 273 (Electroencephalography Lab)
 Student Ambassador for Anthropic
 Psychology, B.S.
@@ -32,8 +32,8 @@ Request GERM 514 to count for FC-PAST
 Request graduation!
 
 ***Work:***
-Research assistant in Joseph Hopfinger’s cognitive psychology lab - [[Academics/Research/Hoplab/Lab work log|Lab work log]]
-Research assistant in Daniel Christoffel’s behavioral neuroscience lab - [[Academics/Research/DC lab/Lab work log|Lab work log]]
+Research assistant in Joseph Hopfinger’s cognitive psychology lab - [[UNC/Research/Hoplab/Lab work log|Lab work log]]
+Research assistant in Daniel Christoffel’s behavioral neuroscience lab - [[UNC/Research/DC lab/Lab work log|Lab work log]]
 Undergraduate learning assistant for NSCI 273 (Electroencephalography Lab)
 Student Ambassador for Anthropic
 
