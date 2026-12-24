@@ -1,6 +1,6 @@
 ## **Presents**
 
-- [ ] Christmas for Mom (puzzle, bookstore gift card, & [playlist](about:blank))
+- [x] Christmas for Mom (puzzle, bookstore gift card, & [playlist](about:blank))
 - [ ] Christmas for Dad (drawing of Scott)
 - [ ] Birthday for Stella (Lovebirds Lego set & drawing)
 
@@ -8,7 +8,7 @@
 
 - [ ] **Sketch of Blake and Lawrence in full polar gear**
 - [ ] Blake and Lawrence as the Waterhouse painting (sketch done)
-- [ ] Painting of Lawrence looking over his shoulder (sketch done)
+- [x] Painting of Lawrence looking over his shoulder
 - [x] Sketch of Blake and Lawrence kissing
 
 ## **Writing**
