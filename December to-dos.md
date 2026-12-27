@@ -1,6 +1,6 @@
 ## **Presents**
 
-- [ ] Birthday for Stella (Lovebirds Lego set & drawing)
+- [ ] Birthday for Stella (Lovebirds Lego set & painting)
 - [x] Christmas for Mom (puzzle, bookstore gift card, & [playlist](about:blank))
 - [x] Christmas for Dad (drawing of Scott)
 
@@ -13,7 +13,7 @@
 
 ## **Writing**
 
-- [ ] Continue working on opening
+- [ ] Finish first chapter
 - [x] Figure out the cause of death for each crew member
 
 ## **Other**
