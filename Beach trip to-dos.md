@@ -1,14 +1,14 @@
 ## **Art** 
 
 - [ ] **Endurance drawing for Brand (with colored pencils)**
-- [ ] **Painting of Stella (on iPad)**
+- [x] **Painting of Stella (on iPad)**
 - [x] Sketch of Blake and Lawrence as the Waterhouse painting
 - [x] Sketch of Blake and Lawrence in polar gear
 - [x] Christmas sketch for Taylor
 
 ## **Writing**
 
-- [ ] Continue working on opening
+- [x] Continue working on opening
 
 ## **Other**
 
