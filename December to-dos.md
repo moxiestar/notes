@@ -14,10 +14,9 @@
 
 ## **Writing**
 
-- [ ] Finish first chapter
+- [x] Work on opening
 - [x] Figure out the cause of death for each crew member
 
 ## **Other**
 
-- [ ] Work on edits (The Terror, The North Water)
 - [x] Write thank you notes
