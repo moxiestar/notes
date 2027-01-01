@@ -19,5 +19,5 @@
 
 ## **Other**
 
-- [ ] **Work on edits (North Water, Terror, No Country for Old Men?)**
+- [ ] **Work on edits (North Water, Terror)**
 - [x] Write thank you notes
