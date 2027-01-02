@@ -1,6 +1,6 @@
 ## **Presents**
 
-- [ ] **Birthday for Stella (Lovebirds Lego set & painting)**
+- [ ] **Birthday for Stella (dagger & painting)**
 - [x] Christmas for Mom (puzzle, bookstore gift card, & [playlist](about:blank))
 - [x] Christmas for Dad (drawing of Scott)
 
@@ -19,5 +19,4 @@
 
 ## **Other**
 
-- [ ] **Work on edits (North Water, Terror)**
 - [x] Write thank you notes
