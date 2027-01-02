@@ -6,8 +6,8 @@
 
 ## **Art ideas**
 
-- [ ] **Endurance drawing for Brand (with colored pencils)**
 - [ ] Blake and Lawrence as the Waterhouse painting (sketch done)
+- [x] Endurance drawing for Brand (with colored pencils)
 - [x] Sketch of Blake and Lawrence in full polar gear
 - [x] Painting of Lawrence looking over his shoulder
 - [x] Sketch of Blake and Lawrence kissing
